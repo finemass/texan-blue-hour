@@ -45,15 +45,37 @@ a:focus-visible { outline: 2px solid var(--amber); outline-offset: 3px }
   letter-spacing: .1em;
   text-transform: uppercase;
 }
-.title span { margin-left: 1em; color: var(--steel); letter-spacing: .06em }
+.title p span { margin-left: 1em; color: var(--steel); letter-spacing: .06em }
 h1, h2, h3, dt, b, kbd { color: var(--ink) }
 h1, h2 { font-family: var(--serif); text-wrap: balance }
 h1 {
   font-weight: 400;
-  font-size: clamp(2.3rem, 8.6vw, 6.4rem);
+  font-size: min(11.5vw, 6.4rem);
   line-height: 1.06;
   letter-spacing: -.048em;
   margin: .16em 0 0;
+}
+/* Keep the selectable title in the same line box as the Stage nameplate. */
+.nameplate {
+  position: relative;
+  width: fit-content;
+  max-width: 100%;
+  white-space: nowrap;
+}
+.nameplate span { color: transparent }
+.nameplate svg {
+  display: block;
+  position: absolute;
+  width: 100%;
+  height: auto;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  pointer-events: none;
+}
+@media (forced-colors: active) {
+  .nameplate span { color: CanvasText }
+  .nameplate svg { display: none }
 }
 nav ol {
   counter-reset: entry;
@@ -162,7 +184,7 @@ dd { margin: 0 0 1rem }
   header, nav, footer { display: none }
   main { width: auto }
   .title { padding: 0 0 9pt; display: flex; align-items: baseline; justify-content: space-between }
-  h1 { font-size: 22pt; margin: 0; order: -1 }
+  h1 { font-size: 22pt; letter-spacing: .04em; margin: 0; order: -1 }
   .title p, h2::before { font-size: 9pt }
   article { font-size: 10pt }
   .sheet + .sheet { break-before: page; page-break-before: always }
