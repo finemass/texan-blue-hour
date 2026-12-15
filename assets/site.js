@@ -25,7 +25,11 @@ function toggle(on) {
   menu.setAttribute('aria-expanded', String(on));
   links.classList.toggle('show', on);
 }
-menu.addEventListener('click', () => toggle(menu.getAttribute('aria-expanded') !== 'true'));
+menu.addEventListener('click', e => {
+  const open = menu.getAttribute('aria-expanded') !== 'true';
+  toggle(open);
+  if (open && e.detail === 0) links.querySelector('a').focus();
+});
 document.addEventListener('click', e => { if (!menu.contains(e.target)) toggle(false); });
 document.addEventListener('keydown', e => {
   if (e.key === 'Escape' && menu.getAttribute('aria-expanded') === 'true') { toggle(false); menu.focus(); }

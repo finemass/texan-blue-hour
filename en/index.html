@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Texan Blue Hour — Dual-amp guitar plug-in</title>
-<meta name="description" content="Play two amps from a single guitar, blend in a rotary speaker and shape the result on a three-channel console."><meta name="theme-color" content="#070f1b">
+<meta name="description" content="Play two amps from a single guitar and blend in a rotary speaker. Download and install Texan Blue Hour v0.1.1 Beta for macOS and Windows."><meta name="theme-color" content="#070f1b">
 <link rel="alternate" hreflang="ko" href="../index.html">
 <link rel="canonical" href="https://finemass.github.io/texan-blue-hour/en/">
-<meta property="og:title" content="Texan Blue Hour"><meta property="og:description" content="Play two amps from a single guitar, blend in a rotary speaker and shape the result on a three-channel console.">
+<meta property="og:title" content="Texan Blue Hour"><meta property="og:description" content="Play two amps from a single guitar and blend in a rotary speaker. Download and install Texan Blue Hour v0.1.1 Beta for macOS and Windows.">
 <meta property="og:image" content="https://finemass.github.io/texan-blue-hour/assets/stage.webp">
 <link rel="icon" href="../assets/mark.svg"><link rel="stylesheet" href="../assets/site.css">
 <script defer src="../assets/site.js"></script></head>
@@ -49,12 +49,35 @@
 <div class="chapters">
 <details open><summary><small>01</small>Fuzz at your fingertips<i></i></summary><div><p>Try the Guitar Volume preset at 8 and 10. The pickup and fuzz input share one circuit model, so turning the guitar down also changes the texture of the distortion.</p><a class="more" href="manual/index.html#pedals">Read the guide <svg class="arrow ne" aria-hidden="true" viewBox="0 0 21 21"><path d="M2 10.5H18.5M11 3l7.5 7.5L11 18" fill="none" stroke="currentColor" stroke-width="1.45"/></svg></a></div></details><details><summary><small>02</small>Wah by foot or by feel<i></i></summary><div><p>Connect an expression pedal for direct control or switch on Auto Wah. Try a run of short, muted notes followed by a sustained phrase.</p><a class="more" href="manual/index.html#wah">Read the guide <svg class="arrow ne" aria-hidden="true" viewBox="0 0 21 21"><path d="M2 10.5H18.5M11 3l7.5 7.5L11 18" fill="none" stroke="currentColor" stroke-width="1.45"/></svg></a></div></details><details><summary><small>03</small>A three-channel console<i></i></summary><div><p>Give the two amps and the rotary speaker their own EQ and compression. Select a channel, press Learn 2 dB and play your loudest passage to set a starting threshold.</p><a class="more" href="manual/index.html#console">Read the guide <svg class="arrow ne" aria-hidden="true" viewBox="0 0 21 21"><path d="M2 10.5H18.5M11 3l7.5 7.5L11 18" fill="none" stroke="currentColor" stroke-width="1.45"/></svg></a></div></details><details><summary><small>04</small>Chorus and plate reverb<i></i></summary><div><p>Set the chorus and plate sends for each channel. Adjust the returns and decay in the FX Rack, then switch back to the mixer to check the balance.</p><a class="more" href="manual/index.html#fx">Read the guide <svg class="arrow ne" aria-hidden="true" viewBox="0 0 21 21"><path d="M2 10.5H18.5M11 3l7.5 7.5L11 18" fill="none" stroke="currentColor" stroke-width="1.45"/></svg></a></div></details>
 </div></section>
-<section id="download"><div class="wrap download"><div>
+<section id="download"><div class="wrap download">
 <p class="eyebrow">03 &nbsp; / &nbsp; DOWNLOADS</p>
-<h2>Downloads</h2>
-<p class="availability"><span class="pilot"></span>The app and plug-ins are in development.</p>
-<p>Read the guide online or save a PDF for your next session. Installers are not yet available.</p>
-</div><div class="guide">
+<div class="release"><h2>Downloads</h2><span class="availability" lang="en"><span class="pilot"></span>v0.1.1 Beta</span></div>
+<div class="packages">
+<a class="package" href="https://github.com/finemass/texan-blue-hour/releases/download/v0.1.1/Texan-Blue-Hour-0.1.1-macOS-arm64.zip"><span><strong>Download Mac ZIP</strong><small>macOS 14.4+ &nbsp; · &nbsp; Apple silicon</small></span><svg class="arrow down" aria-hidden="true" viewBox="0 0 21 21"><path d="M2 10.5H18.5M11 3l7.5 7.5L11 18" fill="none" stroke="currentColor" stroke-width="1.45"/></svg></a>
+<a class="package" href="https://github.com/finemass/texan-blue-hour/releases/download/v0.1.1/Texan-Blue-Hour-0.1.1-Windows-x64.zip"><span><strong>Download Windows ZIP</strong><small>Windows &nbsp; · &nbsp; x64</small></span><svg class="arrow down" aria-hidden="true" viewBox="0 0 21 21"><path d="M2 10.5H18.5M11 3l7.5 7.5L11 18" fill="none" stroke="currentColor" stroke-width="1.45"/></svg></a>
+<p>The <strong>Mac</strong> build has only a local ad hoc signature. Without Developer ID signing or Apple notarization, macOS may block it. <a href="https://support.apple.com/en-us/102445">Apple Support</a></p>
+<p>The <strong>Windows</strong> build is unsigned. You may see a security warning. <a href="https://support.microsoft.com/en-us/windows/security/windows-security/app-browser-control-in-the-windows-security-app">Microsoft Support</a></p>
+</div>
+<p class="extract">Use only the ZIPs from the <a href="https://github.com/finemass/texan-blue-hour/releases/tag/v0.1.1">official GitHub release</a>. Choose your system above and extract the ZIP first.</p>
+<div class="install">
+<div>
+<h3>Install on Mac</h3>
+<p>In Finder, copy the formats you need to these folders.</p>
+<dl>
+<dt>.app</dt><dd>/Applications</dd>
+<dt>.component</dt><dd>~/Library/Audio/Plug-Ins/Components</dd>
+<dt>.vst3</dt><dd>~/Library/Audio/Plug-Ins/VST3</dd>
+</dl>
+</div>
+<div>
+<h3>Install on Windows</h3>
+<p>Open the <code>.exe</code> to play standalone. For the plug-in, copy the entire <code>.vst3</code> folder to the path below.</p>
+<code class="destination">C:\Program Files\Common Files\VST3</code>
+<p>Start with a buffer of 128 or 256 samples on Windows. Stability at 48 kHz with 64 samples is unverified.</p>
+</div>
+</div>
+<p class="rescan">After installing plug-ins, reopen your DAW and rescan for plug-ins.</p>
+<div class="guide">
 <a href="manual/index.html"><span><strong>Read the manual</strong><small>Web edition</small></span><svg class="arrow ne" aria-hidden="true" viewBox="0 0 21 21"><path d="M2 10.5H18.5M11 3l7.5 7.5L11 18" fill="none" stroke="currentColor" stroke-width="1.45"/></svg></a>
 <a href="manual/en.pdf" type="application/pdf" download><span><strong>Download the manual</strong><small>English &nbsp; · &nbsp; PDF</small></span><svg class="arrow down" aria-hidden="true" viewBox="0 0 21 21"><path d="M2 10.5H18.5M11 3l7.5 7.5L11 18" fill="none" stroke="currentColor" stroke-width="1.45"/></svg></a>
 <a href="manual/quick-start-en.pdf" type="application/pdf" hreflang="en" target="_blank" rel="noopener noreferrer" aria-label="Quick start PDF · 3 pages (opens in a new tab)"><span><strong>Quick start PDF</strong><small>English &nbsp; · &nbsp; 3 pages</small></span><svg class="arrow ne" aria-hidden="true" viewBox="0 0 21 21"><path d="M2 10.5H18.5M11 3l7.5 7.5L11 18" fill="none" stroke="currentColor" stroke-width="1.45"/></svg></a>
