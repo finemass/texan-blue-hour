@@ -6,6 +6,9 @@
 <meta name="theme-color" content="#060b12">
 <meta name="description" content="Texan Blue Hour. 퍼즈 페이스부터 두 앰프와 회전 스피커, 세 채널 믹서까지 담은 텍사스 블루스 기타 플러그인. macOS와 Windows용 v0.1.1 Beta 다운로드 및 설치 안내.">
 <title>Texan Blue Hour — Stage</title>
+<link rel="alternate" hreflang="ko" href="stage.html">
+<link rel="alternate" hreflang="en" href="stage.html?lang=en">
+<meta property="og:image" content="https://finemass.github.io/texan-blue-hour/assets/stage.webp">
 <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
 <style>
 :root{
@@ -181,7 +184,7 @@ nav a:focus-visible{outline-offset:-4px}
 .plate:is(.amps,.grille)::before{background:linear-gradient(145deg,#6886a529,#070a0f9a),url("assets/stage/charcoal-ec7ed34f8a.png") center left / 510px auto}
 .plate:is(.floor,.desk,.strings)::before{background-color:#b6a999;background-position:9% center;background-size:cover}
 .scene h2:not(.nameplate){font:500 clamp(34px,min(4.05vw,7.5svh),97px)/1.27 var(--type);letter-spacing:-.042em;color:var(--ivory)}
-.scene h2:not(.nameplate) span{color:var(--blue)}
+.scene h2:not(.nameplate) span span{color:var(--blue)}
 .copy{font:400 clamp(16px,1.28vw,26px)/1.8 var(--type);color:#dcdad4;letter-spacing:-.019em;margin-top:1.45em;width:min(35vw,23em)}
 .copy a,.actions a,.actions button,dialog button{color:#e0dbd3;text-decoration:underline;text-underline-offset:.36em;text-decoration-color:#b3a79780}
 .actions{display:flex;align-items:center;flex-wrap:wrap;gap:0 1.6em;margin-top:1.36em;font-size:clamp(15px,1.13vw,24px);font-weight:510;letter-spacing:-.014em}
@@ -194,7 +197,6 @@ li:last-of-type{border-bottom:1px solid #ad97723e}
 li strong{font:400 clamp(17px,1.5vw,32px)/1.25 var(--display);letter-spacing:-.045em;word-spacing:-.14em;min-width:9em}
 li p{color:#d6d4ce;font:400 clamp(15px,1.2vw,24px)/1.4 var(--type);letter-spacing:-.03em}
 #guide{width:min(29vw,47svh)}
-#download .actions{display:grid;grid-template-columns:max-content max-content;column-gap:clamp(12px,4vw,2.2em)}
 footer{padding:0 var(--margin) 2em;font-size:14px;color:#b2ab9d;line-height:1.5}
 dialog::backdrop{background:#09090af7}
 .dialog-head button{text-decoration:none}
@@ -248,7 +250,6 @@ dialog::backdrop{background:#09090af7}
   li strong{font-size:clamp(17px,4.85vw,29px)}
   li p{font-size:clamp(14px,3.66vw,20px)}
   #guide{width:min(70vw,51svh);height:min(9vw,6.9svh)}
-  .scene#download{padding-bottom:2.5svh}
   footer{font-size:clamp(12px,2.48vw,15px);padding-bottom:1.8em}
   dialog{width:96vw}
   .dialog-head,.switch{gap:1em}
@@ -264,7 +265,6 @@ dialog::backdrop{background:#09090af7}
 @media (orientation:portrait) and (max-height:750px){
   main,header{--rail:60px}
   .scene:not(#home,#presets){padding-block:31svh 1.6svh}
-  .scene#download{padding-top:27svh}
   .plate.closeup img{height:49svh;top:-5svh}
   .plate.amps img{top:-6.2svh}
   .plate.grille img{height:70svh;top:-8svh}
@@ -291,8 +291,6 @@ dialog::backdrop{background:#09090af7}
   li p{font-size:clamp(12px,3.32svh,16px);margin:0}
   ol{margin-top:2svh}
   #guide{width:min(34vw,54svh);height:7svh}
-  #download .actions{column-gap:1.75em}
-  #download .actions a{min-height:36px}
   footer{font-size:12px;padding-bottom:.65em}
 }
 @media (orientation:landscape) and (max-height:365px){
@@ -301,6 +299,86 @@ dialog::backdrop{background:#09090af7}
   .copy{width:52vw}
   .plate.strings::after{background:linear-gradient(90deg,#08090bee 8%,#08090bca 64%,transparent),linear-gradient(transparent 68%,#060709)}
 }
+
+
+/* Download uses the existing amp close-up, nameplate and stage navigation. */
+html:lang(ko) [data-lang=en],html:lang(en) [data-lang=ko]{display:none!important}
+html:lang(en) body{word-break:normal}
+.locale{
+  position:absolute;top:calc(1.4svh + env(safe-area-inset-top));right:max(4vw,15px);
+  display:grid;place-items:center;min-width:44px;min-height:44px;
+  color:var(--ivory);font-size:14px;font-weight:550;text-shadow:0 1px 6px #000;
+}
+.locale:hover{text-decoration:underline;text-underline-offset:.35em}
+#download.scene{padding-block:clamp(42px,6svh,84px) 2svh;justify-content:center;align-items:flex-start}
+#download .edition{display:flex;align-items:center;gap:.95rem;color:#d5c9b4;margin:1em 0 1.3em;font-size:clamp(13px,1.03vw,17px)}
+.edition a,.systems p a,.books a{text-decoration:underline;text-decoration-color:#b3a7978c;text-underline-offset:.27em}
+.edition a:hover,.systems p a:hover,.books a:hover{text-decoration-color:currentColor;color:#fff}
+.edition a{color:var(--blue)}
+.delivery{width:min(49vw,42rem);font-size:clamp(14px,1.04vw,17px);line-height:1.55;color:#dedad2;letter-spacing:-.01em}
+.systems,.instructions{display:grid;grid-template-columns:1fr 1fr;gap:1.4em}
+.systems>div,.instructions>div{min-width:0}
+.systems p{margin:.8em 0 0}
+.systems p a{white-space:nowrap}
+.package{display:flex;align-items:center;justify-content:space-between;gap:.45em;background:#e8deca;color:#141517;
+  border-radius:3px;padding:.9em 1.08em;box-shadow:inset 0 1px #fff5,0 3px 12px #0004}
+.package:hover{background:#f6efdf}
+.package strong,.package small{display:block}
+.package strong{font-size:1.13em;letter-spacing:-.025em}
+.package small{font-size:.91em;color:#45433f;margin-top:.1em}
+.package svg{width:1.3em;flex:none;fill:none;stroke:currentColor;stroke-width:1.5}
+.delivery details{border-block:1px solid #c2b19060;margin-top:1.3em}
+.delivery summary{display:flex;align-items:center;justify-content:space-between;padding:.83em 0;cursor:pointer;list-style:none;color:var(--ivory);font-weight:550;font-size:1.05em}
+.delivery summary::-webkit-details-marker{display:none}
+.delivery summary::after{content:"+";font:1.3em/1 var(--display);color:#dfd3bd;padding-right:.25em}
+.delivery details[open] summary::after{content:"−"}
+.delivery details p{margin-bottom:.7em}
+.instructions strong{display:block;margin-bottom:.25em;color:var(--ivory)}
+.instructions code{font-size:.91em;white-space:normal;overflow-wrap:anywhere;color:#c7dae5}
+.instructions div>code{display:block;margin-bottom:.5em}
+.books{display:flex;align-items:center;gap:0 1.55em;flex-wrap:wrap;margin-top:.35em;font-weight:500;color:var(--ivory)}
+.books a{display:inline-flex;align-items:center;min-height:44px}
+.plate.grille::after{background:linear-gradient(90deg,#090b0e 16%,#0a0d11ed 43%,#0a0d11c9 55%,transparent 81%),linear-gradient(0deg,#070709 4%,#090a0c 17%,transparent 58%)}
+@media (orientation:landscape) and (max-width:1130px){
+  .delivery{width:min(63vw,36rem)}
+  .plate.grille::after{background:linear-gradient(90deg,#090b0e 15%,#090b0eeb 53%,#090b0ead 69%,transparent 90%),linear-gradient(0deg,#070709 5%,transparent 58%)}
+}
+@media (orientation:portrait){
+  #download.scene{padding-block:clamp(85px,23svh,300px) 1.3svh;justify-content:end}
+  .delivery{width:min(100%,42rem)}
+  .plate.grille::after{background:linear-gradient(#08090b19,#090b0fac 15svh,#090b0fef 28svh,#090b0f 46svh,#08080a)}
+  #download .edition{margin:.65em 0 1em}
+}
+@media (max-width:680px){
+  .delivery{font-size:14px}
+  .systems,.instructions{grid-template-columns:minmax(0,1fr);gap:1.05em}
+  .package{padding:.74em 1em}
+  .package strong{font-size:1.1em}
+  .package small{font-size:.9em}
+  .systems p{margin-top:.55em}
+  .delivery details{margin-top:1em}
+  .books{column-gap:1.15em}
+  html:lang(en) nav a{min-width:0;font-size:clamp(12px,3.3vw,15px);padding-inline:.18em}
+}
+@media (orientation:portrait) and (max-height:750px){
+  #download.scene{padding-top:max(52px,12svh)}
+  .plate.grille::after{background:linear-gradient(#090b0e66,#090b0fd9 12svh,#090b0f 35svh)}
+}
+@media (orientation:landscape) and (max-height:630px){
+  #download.scene{padding-block:12px 0}
+  .delivery{width:77vw;font-size:13px}
+  .systems,.instructions{grid-template-columns:1fr 1fr;gap:1em}
+  .package{padding:.53em .8em}
+  .systems p{margin-top:.45em}
+  #download .edition{margin-block:.45em}
+  .delivery details{margin:.55em 0 0}
+  .delivery summary{padding-block:.55em}
+  .delivery .books a{min-height:38px}
+  .books{margin-top:0}
+  footer{padding-bottom:.25em}
+  .plate.grille::after{background:linear-gradient(90deg,#090b0e 15%,#090b0ee8 65%,#090b0ebe 84%,transparent 100%)}
+}
+
 
 </style>
 <style>
@@ -348,30 +426,37 @@ html.waiting body{background:#07101d}
 @keyframes ts9-pilot-settle{from{transform:scale(1.22);opacity:1}to{transform:scale(1);opacity:.93}}
 @media(prefers-reduced-motion:reduce){#entry{transition:none}#entry.lit .lamp:before{animation:none}}
 </style>
-<script>if(!location.hash)document.documentElement.classList.add('starting');</script>
+<script>
+if(new URLSearchParams(location.search).get('lang')==='en'){
+  document.documentElement.lang='en';
+  document.querySelector('meta[name="description"]').content='Texan Blue Hour, a dual-amp blues guitar plug-in. Download v0.1.1 Beta for macOS and Windows.';
+}
+if(!location.hash)document.documentElement.classList.add('starting');
+</script>
 </head>
 <body id="top">
-<section id="entry" aria-label="Texan Blue Hour 입장" hidden>
+<section id="entry" aria-label="Texan Blue Hour 입장" data-en-label="Enter Texan Blue Hour" hidden>
   <img class="boards" alt="" src="assets/stage/walnut-ff47d8a344.png" fetchpriority="high">
   <canvas class="sunlight floorLight" aria-hidden="true"></canvas>
   <canvas class="sunlight air" aria-hidden="true"></canvas>
   <div class="motes" aria-hidden="true"></div>
-  <button id="stomp" aria-label="TS9 페달을 눌러 Texan Blue Hour 소개 보기" type="button">
+  <button id="stomp" aria-label="TS9 페달을 눌러 Texan Blue Hour 소개 보기" data-en-label="Press the TS9 pedal to enter Texan Blue Hour" type="button">
     <canvas class="shadow" aria-hidden="true"></canvas>
     <canvas class="casting" aria-hidden="true"></canvas>
     <canvas class="tread" aria-hidden="true"></canvas>
     <span class="lamp" aria-hidden="true"></span>
   </button>
 </section>
-<a class="skip" href="#main">본문으로 이동</a>
+<a class="skip" href="#main" data-en="Skip to content">본문으로 이동</a>
 <header>
-  <nav aria-label="제품 둘러보기">
-    <a href="#top" aria-current="location">무대</a>
-    <a href="#chain">페달</a>
-    <a href="#amps">앰프</a>
-    <a href="#console">믹서</a>
-    <a href="#presets">프리셋</a>
-    <a href="#download">다운로드</a>
+  <a class="locale" href="?lang=en#top" lang="en" hreflang="en" aria-label="English">EN</a>
+  <nav aria-label="제품 둘러보기" data-en-label="Explore Texan Blue Hour">
+    <a href="#top" aria-current="location" data-en="Stage">무대</a>
+    <a href="#chain" data-en="Pedals">페달</a>
+    <a href="#amps" data-en="Amps">앰프</a>
+    <a href="#console" data-en="Mixer">믹서</a>
+    <a href="#presets" data-en="Presets">프리셋</a>
+    <a href="#download" data-en="Download">다운로드</a>
   </nav>
 </header>
 <main id="main" tabindex="-1" aria-live="polite">
@@ -386,67 +471,106 @@ html.waiting body{background:#07101d}
     </filter>
   </svg>
   <div class="plate stage current" aria-hidden="true"><div class="shaft"></div><img decoding="sync" id="stage" src="assets/stage/backline-9380ef7369.jpg" alt="" fetchpriority="high"></div>
-  <div class="plate closeup grille" aria-hidden="true"><img decoding="sync" id="sss" fetchpriority="low" src="assets/stage/silver-string-66e67870f7.png" alt="Silver String 002의 High와 Low 필터, 하단의 캐비닛 IR과 M7 Coupled 설정"></div>
-  <img hidden id="vv" fetchpriority="low" src="assets/stage/vibroverb-d508e1a4db.png" alt="Vibroverb의 Vibrato 채널, 하단의 캐비닛 IR과 Power Amp 설정">
-  <div class="plate closeup floor" aria-hidden="true"><img decoding="sync" id="floor" fetchpriority="low" src="assets/stage/pedals-8c98b4da5c.png" alt="월넛 바닥 위의 앰프 분배기와 튜브 스크리머, 퍼즈 페이스, 와우"></div>
-  <div class="plate closeup amps" aria-hidden="true"><img decoding="sync" id="live" fetchpriority="low" src="assets/stage/dual-stage-798eaf9e1d.png" alt="SSS와 Vibroverb, Vibratone이 켜진 Dual Stage 화면"></div>
-  <div class="plate closeup desk" aria-hidden="true"><img decoding="sync" id="desk" fetchpriority="low" src="assets/stage/mixer-7d143afeeb.png" alt="세 개의 미터와 채널별 EQ, 페이더가 있는 믹서"></div>
+  <div class="plate closeup grille" aria-hidden="true"><img decoding="sync" id="sss" data-en-alt="Silver String 002 filters and studio settings" fetchpriority="low" src="assets/stage/silver-string-66e67870f7.png" alt="Silver String 002의 High와 Low 필터, 하단의 캐비닛 IR과 M7 Coupled 설정"></div>
+  <img hidden id="vv" data-en-alt="Vibroverb vibrato channel and power amp settings" fetchpriority="low" src="assets/stage/vibroverb-d508e1a4db.png" alt="Vibroverb의 Vibrato 채널, 하단의 캐비닛 IR과 Power Amp 설정">
+  <div class="plate closeup floor" aria-hidden="true"><img decoding="sync" id="floor" data-en-alt="Amp splitter, Tube Screamer, Fuzz Face and wah on a walnut floor" fetchpriority="low" src="assets/stage/pedals-8c98b4da5c.png" alt="월넛 바닥 위의 앰프 분배기와 튜브 스크리머, 퍼즈 페이스, 와우"></div>
+  <div class="plate closeup amps" aria-hidden="true"><img decoding="sync" id="live" data-en-alt="Dual Stage with SSS, Vibroverb and Vibratone" fetchpriority="low" src="assets/stage/dual-stage-798eaf9e1d.png" alt="SSS와 Vibroverb, Vibratone이 켜진 Dual Stage 화면"></div>
+  <div class="plate closeup desk" aria-hidden="true"><img decoding="sync" id="desk" data-en-alt="Three-channel mixer with meters, EQ and faders" fetchpriority="low" src="assets/stage/mixer-7d143afeeb.png" alt="세 개의 미터와 채널별 EQ, 페이더가 있는 믹서"></div>
   <div class="plate strings" aria-hidden="true"><img decoding="sync" data-copy="stage" alt=""></div>
 
   <section class="scene" id="home" aria-labelledby="name">
     <h1 class="nameplate" id="name" lang="en"><span>Texan Blue Hour</span><svg viewBox="-2 -3 1119 106" aria-hidden="true" focusable="false" fill="currentColor" fill-rule="evenodd" stroke="currentColor" stroke-width="1.12" stroke-linejoin="round"><path transform="translate(0 0)" d="M0 0H66V34H55L54 16Q54 11 49 11H41V84Q41 89 46 89H52V100H14V89H20Q25 89 25 84V11H17Q12 11 12 16L11 34H0Z"/><path transform="translate(80 0)" d="M0 0H61V30H50L49 16Q49 11 44 11H25V43H34Q38 43 38 39V34H48V64H38V58Q38 54 34 54H25V89H45Q50 89 50 84L51 68H62V100H0V89H5Q9 89 9 85V15Q9 11 5 11H0Z"/><path transform="translate(156 0)" d="M1 0H34V11H31Q26 11 29 16L39 36L49 16Q52 11 47 11H44V0H71V11H68Q64 11 61 17L45 48L63 83Q66 89 70 89H72V100H39V89H42Q47 89 44 84L33 61L22 84Q19 89 24 89H27V100H0V89H2Q6 89 9 83L27 49L10 16Q8 11 4 11H1Z"/><path transform="translate(240 0)" d="M24 0H49L67 84Q68 89 72 89H75V100H42V89H47Q51 89 50 84L48 73H23L21 84Q20 89 24 89H28V100H0V89H3Q7 89 8 84ZM25 62H46L36 12H35Z"/><path transform="translate(328 0)" d="M0 0H26L54 69H55V16Q55 11 50 11H46V0H76V11H72Q67 11 67 16V100H51L22 29H21V84Q21 89 26 89H30V100H0V89H4Q9 89 9 84V16Q9 11 4 11H0Z"/><path transform="translate(448 0)" d="M0 0H35Q63 0 63 24Q63 42 48 47V48Q66 51 66 72Q66 100 36 100H0V89H5Q9 89 9 85V15Q9 11 5 11H0ZM25 11V43H33Q47 43 47 26Q47 11 33 11ZM25 54V89H34Q49 89 49 71Q49 54 34 54Z"/><path transform="translate(528 0)" d="M0 0H36V11H30Q25 11 25 16V89H42Q47 89 47 84L48 65H59V100H0V89H5Q9 89 9 85V15Q9 11 5 11H0Z"/><path transform="translate(600 0)" d="M0 0H33V11H29Q24 11 24 16V70Q24 89 38 89Q52 89 52 70V16Q52 11 47 11H43V0H73V11H69Q65 11 65 16V70Q65 101 37 101Q8 101 8 70V16Q8 11 4 11H0Z"/><path transform="translate(686 0)" d="M0 0H61V30H50L49 16Q49 11 44 11H25V43H34Q38 43 38 39V34H48V64H38V58Q38 54 34 54H25V89H45Q50 89 50 84L51 68H62V100H0V89H5Q9 89 9 85V15Q9 11 5 11H0Z"/><path transform="translate(792 0)" d="M0 0H33V11H29Q25 11 25 15V43H50V15Q50 11 46 11H42V0H75V11H70Q66 11 66 15V85Q66 89 70 89H75V100H42V89H46Q50 89 50 85V55H25V85Q25 89 29 89H33V100H0V89H5Q9 89 9 85V15Q9 11 5 11H0Z"/><path transform="translate(880 0)" d="M33.5 -1C56 -1 66 15 66 50S56 101 33.5 101S1 85 1 50S11 -1 33.5 -1ZM33.5 10C21 10 18 21 18 50S21 90 33.5 90S49 79 49 50S46 10 33.5 10Z"/><path transform="translate(959 0)" d="M0 0H33V11H29Q24 11 24 16V70Q24 89 38 89Q52 89 52 70V16Q52 11 47 11H43V0H73V11H69Q65 11 65 16V70Q65 101 37 101Q8 101 8 70V16Q8 11 4 11H0Z"/><path transform="translate(1045 0)" d="M0 0H36Q64 0 64 27Q64 47 47 53L61 84Q63 89 67 89H70V100H49L32 57H25V85Q25 89 29 89H34V100H0V89H5Q9 89 9 85V15Q9 11 5 11H0ZM25 11V46H33Q48 46 48 28Q48 11 33 11Z"/></svg></h1>
-    <p>두 앰프가 함께 울리는 <span>텍사스 블루스 기타 플러그인.</span></p>
+    <p><span data-lang="ko">두 앰프가 함께 울리는 <span>텍사스 블루스 기타 플러그인.</span></span><span data-lang="en">Two amps, one guitar.<span>A Texas blues plug-in.</span></span></p>
   </section>
   <section class="scene" id="chain" aria-labelledby="tone" hidden>
-    <h2 id="tone">기타 볼륨에<br><span>반응하는 퍼즈.</span></h2>
-    <p class="copy">볼륨을 살짝 내리면 퍼즈 페이스의 거친 결이 부드러워집니다. TS9과 TS10을 바꿔 끼우고, 와우는 피킹에 맞춰 열리게 할 수 있습니다.</p>
+    <h2 id="tone"><span data-lang="ko">기타 볼륨에<br><span>반응하는 퍼즈.</span></span><span data-lang="en">Fuzz that follows<br><span>your volume knob.</span></span></h2>
+    <p class="copy" data-en="Roll back the guitar volume to soften the edge of the Fuzz Face. Switch between the TS9 and TS10, or let your picking open the wah.">볼륨을 살짝 내리면 퍼즈 페이스의 거친 결이 부드러워집니다. TS9과 TS10을 바꿔 끼우고, 와우는 피킹에 맞춰 열리게 할 수 있습니다.</p>
     <div class="actions">
-      <button data-photo="floor" aria-haspopup="dialog">페달보드 크게 보기</button>
-      <a href="manual/index.html#pedals">페달 사용법</a>
+      <button data-photo="floor" aria-haspopup="dialog" data-en="View pedalboard">페달보드 크게 보기</button>
+      <a href="manual/index.html#pedals" data-en="Pedal guide">페달 사용법</a>
     </div>
   </section>
   <section class="scene" id="amps" aria-labelledby="blend" hidden>
-    <h2 id="blend">한 음에 담긴<br><span>두 앰프의 울림.</span></h2>
-    <p class="copy">Silver String 002의 또렷한 저음과 Vibroverb의 스프링 잔향을 Blend로 섞어 보세요. 회전 스피커 <a href="manual/index.html#amps">Vibratone</a>을 켜면 긴 음에 움직임이 생깁니다.</p>
+    <h2 id="blend"><span data-lang="ko">한 음에 담긴<br><span>두 앰프의 울림.</span></span><span data-lang="en">One note.<br><span>Two amps.</span></span></h2>
+    <p class="copy"><span data-lang="ko">Silver String 002의 또렷한 저음과 Vibroverb의 스프링 잔향을 Blend로 섞어 보세요. 회전 스피커 <a href="manual/index.html#amps">Vibratone</a>을 켜면 긴 음에 움직임이 생깁니다.</span><span data-lang="en">Blend the clear lows of the Silver String 002 with the spring reverb of the Vibroverb. Switch on the <a href="en/manual/index.html#amps">Vibratone</a> to add movement to sustained notes.</span></p>
     <div class="actions">
-      <button data-photo="sss" aria-haspopup="dialog" aria-label="SSS의 IR &amp; Studio 설정 보기">SSS 설정</button>
-      <button data-photo="vv" aria-haspopup="dialog" aria-label="Vibroverb의 IR &amp; Studio 설정 보기">Vibroverb 설정</button>
-      <button data-photo="live" aria-haspopup="dialog">무대 크게 보기</button>
+      <button data-photo="sss" aria-haspopup="dialog" aria-label="SSS의 IR &amp; Studio 설정 보기" data-en-label="View SSS settings" data-en="SSS settings">SSS 설정</button>
+      <button data-photo="vv" aria-haspopup="dialog" aria-label="Vibroverb의 IR &amp; Studio 설정 보기" data-en-label="View Vibroverb settings" data-en="Vibroverb settings">Vibroverb 설정</button>
+      <button data-photo="live" aria-haspopup="dialog" data-en="View stage">무대 크게 보기</button>
     </div>
   </section>
   <section class="scene" id="console" aria-labelledby="mix" hidden>
-    <h2 id="mix">세 스피커,<br><span>세 개의 페이더.</span></h2>
-    <p class="copy">SSS와 Vibroverb의 음량을 그대로 두고 Vibratone만 키울 수 있습니다. 각 채널에 Dimension D 코러스와 플레이트 잔향을 더해 보세요.</p>
+    <h2 id="mix"><span data-lang="ko">세 스피커,<br><span>세 개의 페이더.</span></span><span data-lang="en">Three speakers.<br><span>Three faders.</span></span></h2>
+    <p class="copy" data-en="Bring up the Vibratone without changing either amp’s level. Add Dimension D chorus and plate reverb to each channel.">SSS와 Vibroverb의 음량을 그대로 두고 Vibratone만 키울 수 있습니다. 각 채널에 Dimension D 코러스와 플레이트 잔향을 더해 보세요.</p>
     <div class="actions">
-      <button data-photo="desk" aria-haspopup="dialog">믹서 크게 보기</button>
-      <a href="manual/index.html#console">믹서 사용법</a>
+      <button data-photo="desk" aria-haspopup="dialog" data-en="View mixer">믹서 크게 보기</button>
+      <a href="manual/index.html#console" data-en="Mixer guide">믹서 사용법</a>
     </div>
   </section>
   <section class="scene" id="presets" aria-labelledby="five" hidden>
-    <h2 id="five">다섯 가지 프리셋.</h2>
+    <h2 id="five" data-en="Five presets.">다섯 가지 프리셋.</h2>
     <ol role="list">
-      <li><strong lang="en">1985 Dallas</strong><p>두 앰프에 TS9과 옅은 플레이트 잔향.</p></li>
-      <li><strong lang="en">1984 Studio Solo</strong><p>Solo ride를 누르는 동안 퍼지는 코러스.</p></li>
-      <li><strong lang="en">1984 Rotary</strong><p>Fast를 누르면 서서히 빨라지는 회전 스피커.</p></li>
-      <li><strong lang="en">1988 Fuzz</strong><p>퍼즈 페이스에 TS10을 겹친 두툼한 리드 톤.</p></li>
-      <li><strong lang="en">Guitar Volume</strong><p>기타 볼륨을 8로 낮춰 한결 가벼워진 퍼즈.</p></li>
+      <li><strong lang="en">1985 Dallas</strong><p data-en="Both amps, a TS9 and a touch of plate reverb.">두 앰프에 TS9과 옅은 플레이트 잔향.</p></li>
+      <li><strong lang="en">1984 Studio Solo</strong><p data-en="Hold Solo ride to bring in the chorus.">Solo ride를 누르는 동안 퍼지는 코러스.</p></li>
+      <li><strong lang="en">1984 Rotary</strong><p data-en="Press Fast to spin up the rotary speaker.">Fast를 누르면 서서히 빨라지는 회전 스피커.</p></li>
+      <li><strong lang="en">1988 Fuzz</strong><p data-en="A TS10 over the Fuzz Face for a thicker lead.">퍼즈 페이스에 TS10을 겹친 두툼한 리드 톤.</p></li>
+      <li><strong lang="en">Guitar Volume</strong><p data-en="Lighter fuzz with guitar volume rolled back to 8.">기타 볼륨을 8로 낮춰 한결 가벼워진 퍼즈.</p></li>
     </ol>
-    <div class="actions"><a href="manual/index.html#presets">프리셋 사용법</a></div>
+    <div class="actions"><a href="manual/index.html#presets" data-en="Preset guide">프리셋 사용법</a></div>
   </section>
   <section class="scene" id="download" aria-labelledby="guide" hidden>
     <h2 class="nameplate" id="guide" lang="en"><span>Texan Blue Hour</span><svg viewBox="-2 -3 1119 106" aria-hidden="true" focusable="false" fill="currentColor" fill-rule="evenodd" stroke="currentColor" stroke-width="1.12" stroke-linejoin="round"><path transform="translate(0 0)" d="M0 0H66V34H55L54 16Q54 11 49 11H41V84Q41 89 46 89H52V100H14V89H20Q25 89 25 84V11H17Q12 11 12 16L11 34H0Z"/><path transform="translate(80 0)" d="M0 0H61V30H50L49 16Q49 11 44 11H25V43H34Q38 43 38 39V34H48V64H38V58Q38 54 34 54H25V89H45Q50 89 50 84L51 68H62V100H0V89H5Q9 89 9 85V15Q9 11 5 11H0Z"/><path transform="translate(156 0)" d="M1 0H34V11H31Q26 11 29 16L39 36L49 16Q52 11 47 11H44V0H71V11H68Q64 11 61 17L45 48L63 83Q66 89 70 89H72V100H39V89H42Q47 89 44 84L33 61L22 84Q19 89 24 89H27V100H0V89H2Q6 89 9 83L27 49L10 16Q8 11 4 11H1Z"/><path transform="translate(240 0)" d="M24 0H49L67 84Q68 89 72 89H75V100H42V89H47Q51 89 50 84L48 73H23L21 84Q20 89 24 89H28V100H0V89H3Q7 89 8 84ZM25 62H46L36 12H35Z"/><path transform="translate(328 0)" d="M0 0H26L54 69H55V16Q55 11 50 11H46V0H76V11H72Q67 11 67 16V100H51L22 29H21V84Q21 89 26 89H30V100H0V89H4Q9 89 9 84V16Q9 11 4 11H0Z"/><path transform="translate(448 0)" d="M0 0H35Q63 0 63 24Q63 42 48 47V48Q66 51 66 72Q66 100 36 100H0V89H5Q9 89 9 85V15Q9 11 5 11H0ZM25 11V43H33Q47 43 47 26Q47 11 33 11ZM25 54V89H34Q49 89 49 71Q49 54 34 54Z"/><path transform="translate(528 0)" d="M0 0H36V11H30Q25 11 25 16V89H42Q47 89 47 84L48 65H59V100H0V89H5Q9 89 9 85V15Q9 11 5 11H0Z"/><path transform="translate(600 0)" d="M0 0H33V11H29Q24 11 24 16V70Q24 89 38 89Q52 89 52 70V16Q52 11 47 11H43V0H73V11H69Q65 11 65 16V70Q65 101 37 101Q8 101 8 70V16Q8 11 4 11H0Z"/><path transform="translate(686 0)" d="M0 0H61V30H50L49 16Q49 11 44 11H25V43H34Q38 43 38 39V34H48V64H38V58Q38 54 34 54H25V89H45Q50 89 50 84L51 68H62V100H0V89H5Q9 89 9 85V15Q9 11 5 11H0Z"/><path transform="translate(792 0)" d="M0 0H33V11H29Q25 11 25 15V43H50V15Q50 11 46 11H42V0H75V11H70Q66 11 66 15V85Q66 89 70 89H75V100H42V89H46Q50 89 50 85V55H25V85Q25 89 29 89H33V100H0V89H5Q9 89 9 85V15Q9 11 5 11H0Z"/><path transform="translate(880 0)" d="M33.5 -1C56 -1 66 15 66 50S56 101 33.5 101S1 85 1 50S11 -1 33.5 -1ZM33.5 10C21 10 18 21 18 50S21 90 33.5 90S49 79 49 50S46 10 33.5 10Z"/><path transform="translate(959 0)" d="M0 0H33V11H29Q24 11 24 16V70Q24 89 38 89Q52 89 52 70V16Q52 11 47 11H43V0H73V11H69Q65 11 65 16V70Q65 101 37 101Q8 101 8 70V16Q8 11 4 11H0Z"/><path transform="translate(1045 0)" d="M0 0H36Q64 0 64 27Q64 47 47 53L61 84Q63 89 67 89H70V100H49L32 57H25V85Q25 89 29 89H34V100H0V89H5Q9 89 9 85V15Q9 11 5 11H0ZM25 11V46H33Q48 46 48 28Q48 11 33 11Z"/></svg></h2>
-    <p class="copy">v0.1.1 Beta &nbsp; · &nbsp; macOS / Windows</p>
-    <div class="actions">
-      <a href="index.html#download" hreflang="ko">다운로드 및 설치</a>
-      <a href="en/index.html#download" hreflang="en" lang="en">Download &amp; install</a>
-      <a href="manual/quick-start-ko.pdf" type="application/pdf" target="_blank" rel="noopener" hreflang="ko">퀵스타트 가이드</a>
-      <a href="manual/index.html#top" hreflang="ko">한국어 사용 설명서</a>
-      <a href="en/manual/quick-start-en.pdf" type="application/pdf" target="_blank" rel="noopener" hreflang="en" lang="en">Quick start guide</a>
-      <a href="en/manual/index.html#top" hreflang="en" lang="en">English manual</a>
+    <p class="edition"><span lang="en">v0.1.1 Beta</span>
+      <a href="https://github.com/finemass/texan-blue-hour/releases/tag/v0.1.1" data-en="Official GitHub release">공식 GitHub 릴리스</a>
+    </p>
+    <div class="delivery">
+      <div class="systems">
+        <div>
+          <a class="package" href="https://github.com/finemass/texan-blue-hour/releases/download/v0.1.1/Texan-Blue-Hour-0.1.1-macOS-arm64.zip">
+            <span><strong data-en="Download Mac ZIP">Mac용 ZIP 다운로드</strong><small>macOS 14.4+ · Apple silicon</small></span>
+            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v13m-6-6 6 6 6-6M4 16v5h16v-5"/></svg>
+          </a>
+          <p><span data-en="The Mac build has an ad hoc signature only. macOS may block it because it lacks Developer ID signing and Apple notarization.">Mac 버전은 로컬 임시 서명만 적용했습니다. Developer ID 서명과 Apple 공증이 없어 실행이 차단될 수 있습니다.</span>
+            <a href="https://support.apple.com/ko-kr/102445" data-en-href="https://support.apple.com/en-us/102445" data-en="Apple Support">Apple 지원</a></p>
+        </div>
+        <div>
+          <a class="package" href="https://github.com/finemass/texan-blue-hour/releases/download/v0.1.1/Texan-Blue-Hour-0.1.1-Windows-x64.zip">
+            <span><strong data-en="Download Windows ZIP">Windows용 ZIP 다운로드</strong><small>Windows · x64</small></span>
+            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v13m-6-6 6 6 6-6M4 16v5h16v-5"/></svg>
+          </a>
+          <p><span data-en="Windows may show a security warning because this build is unsigned.">Windows 버전은 서명되지 않아 보안 경고가 표시될 수 있습니다.</span>
+            <a href="https://support.microsoft.com/ko-kr/windows/security/windows-security/app-browser-control-in-the-windows-security-app" data-en-href="https://support.microsoft.com/en-us/windows/security/windows-security/app-browser-control-in-the-windows-security-app" data-en="Microsoft Support">Microsoft 지원</a></p>
+          <p data-en="Start with a 128 or 256 sample buffer. Stability at 48 kHz with 64 samples is unverified.">버퍼는 128 또는 256샘플로 시작하세요. 48 kHz에서 64샘플은 안정성을 확인하지 못했습니다.</p>
+        </div>
+      </div>
+      <details>
+        <summary data-en="Installation instructions">설치 방법</summary>
+        <p data-en="Use only the ZIPs from the official GitHub release. Extract the ZIP before installing.">공식 GitHub 릴리스에서 받은 ZIP만 사용하세요. 먼저 압축을 푸세요.</p>
+        <div class="instructions">
+          <div>
+            <strong>Mac</strong>
+            <p data-en="In Finder, copy the formats you need to these folders.">Finder에서 사용할 파일을 아래 폴더로 복사하세요.</p>
+            <code>.app → /Applications</code>
+            <code>.component → ~/Library/Audio/Plug-Ins/Components</code>
+            <code>.vst3 → ~/Library/Audio/Plug-Ins/VST3</code>
+          </div>
+          <div>
+            <strong>Windows</strong>
+            <p data-en="Open the .exe to play standalone. For the plug-in, copy the entire .vst3 folder to the path below.">단독 실행은 .exe 파일을 여세요. 플러그인은 .vst3 폴더 전체를 아래 경로로 복사하세요.</p>
+            <code>C:\Program Files\Common Files\VST3</code>
+          </div>
+        </div>
+        <p data-en="After installing, reopen your DAW and rescan for plug-ins.">설치 후 DAW를 다시 열고 플러그인을 다시 검색하세요.</p>
+      </details>
+      <div class="books">
+        <a href="manual/index.html#top" data-en-href="en/manual/index.html#top" data-en="Manual">사용 설명서</a>
+        <a href="manual/ko.pdf" data-en-href="en/manual/en.pdf" data-en="Manual PDF" type="application/pdf" download>매뉴얼 PDF</a>
+        <a href="manual/quick-start-ko.pdf" data-en-href="en/manual/quick-start-en.pdf" data-en="Quick start PDF" type="application/pdf" target="_blank" rel="noopener noreferrer">퀵스타트 PDF</a>
+      </div>
     </div>
   </section>
 </main>
-<footer hidden>무대 연출 이미지와 개발판 화면을 사용했습니다.</footer>
+<footer hidden data-en="Images include staged artwork and development builds.">무대 연출 이미지와 개발판 화면을 사용했습니다.</footer>
 <dialog aria-labelledby="caption">
   <div class="dialog-head">
     <h2 id="caption" aria-live="polite"></h2>
@@ -454,24 +578,38 @@ html.waiting body{background:#07101d}
       <button data-model="sss">SSS</button>
       <button data-model="vv">Vibroverb</button>
     </div>
-    <button id="close" autofocus>닫기</button>
+    <button id="close" autofocus data-en="Close">닫기</button>
   </div>
-  <div class="frame"><button class="enlarge" aria-label="사진 확대" aria-pressed="false"><img decoding="sync" alt=""></button></div>
+  <div class="frame"><button class="enlarge" aria-label="사진 확대" data-en-label="Zoom image" aria-pressed="false"><img decoding="sync" alt=""></button></div>
 </dialog>
 <script>
 (()=>{
   const get=s=>document.querySelector(s),all=s=>Array.from(document.querySelectorAll(s));
+  const english=document.documentElement.lang==='en';
+  const locale=get('.locale');
+  if(english){
+    for(const el of all('[data-en]'))el.textContent=el.dataset.en;
+    for(const el of all('[data-en-label]'))el.setAttribute('aria-label',el.dataset.enLabel);
+    for(const el of all('[data-en-alt]'))el.alt=el.dataset.enAlt;
+    for(const el of all('[data-en-href]'))el.href=el.dataset.enHref;
+    for(const el of all('.actions a[href^="manual/"]'))el.href='en/'+el.getAttribute('href');
+    locale.textContent='한국어';
+    locale.lang=locale.hreflang='ko';
+    locale.setAttribute('aria-label','한국어');
+  }
   const main=get('main'),links=all('nav a'),scenes=all('.scene');
   const plates=['stage','floor','amps','desk','strings','grille'].map(name=>get('.plate.'+name));
   const dialog=get('dialog'),frame=get('.frame'),photo=frame.querySelector('img');
-  const captions={floor:'페달보드',live:'Dual Stage',desk:'믹서',sss:'SSS',vv:'Vibroverb'};
+  const captions={floor:english?'Pedalboard':'페달보드',live:'Dual Stage',desk:english?'Mixer':'믹서',sss:'SSS',vv:'Vibroverb'};
   let index=0,settled;
   for(const img of all('[data-copy]'))img.src=document.getElementById(img.dataset.copy).src;
   function display(hash){
     if(dialog.open)dialog.close();
     if(hash==='#main'){main.tabIndex=-1;main.focus();return}
-    if(hash==='#signal')hash='#chain';
+    if(hash==='#signal'||hash==='#pedals')hash='#chain';
+    if(/^#(?:tab-)?(stack|combo|rotor)$/.test(hash))hash='#amps';
     const next=Math.max(0,links.findIndex(link=>link.hash===hash));
+    locale.href=(english?'stage.html':'stage.html?lang=en')+links[next].hash;
     if(next===index)return;
     const focusInside=scenes[index].contains(document.activeElement);
     // Offscreen WebKit can suspend the animation clock. Keep static previews readable.
@@ -517,7 +655,7 @@ html.waiting body{background:#07101d}
   });
   let touch;
   main.addEventListener('touchstart',e=>{
-    touch=e.touches.length===1&&!e.target.closest('a,button')?e.touches[0]:null;
+    touch=e.touches.length===1&&!e.target.closest('a,button,summary,code')?e.touches[0]:null;
   },{passive:true});
   main.addEventListener('touchend',e=>{
     if(!touch||main.inert||dialog.open||window.visualViewport?.scale>1)return;
