@@ -342,6 +342,18 @@ html:lang(en) body{word-break:normal}
 .instructions code{font-size:.91em;white-space:normal;overflow-wrap:anywhere;color:#c7dae5}
 .instructions div>code{display:block;margin-bottom:.5em}
 .books{display:flex;align-items:center;gap:0 1.55em;flex-wrap:wrap;margin-top:.35em;font-weight:500;color:var(--ivory)}
+
+.download-community{border-top:1px solid #bca98c4f;margin:1.2em 0 0;padding:.92em 0 .1em}
+.download-community h3{margin:0;color:var(--ivory);font-size:1.05em;font-weight:620;letter-spacing:-.02em}
+.download-community p{margin:.28em 0 .55em;max-width:42em;color:#c6c0b7;font-size:.93em;line-height:1.54}
+.download-community-actions{display:flex;align-items:center;gap:4px 1em;flex-wrap:wrap}
+.download-community-actions a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;gap:.4em;font-size:.95em;font-weight:590;white-space:nowrap}
+.download-support{color:#f2dcc0;border:1px solid #d2ad7b66;border-radius:3px;padding:0 .9em;background:#c8a16e12}
+.download-support:hover,.download-support:focus-visible{background:#e8deca;color:#141517}
+.download-feedback{color:#bfcfda;text-decoration:underline;text-decoration-color:#bbcddd66;text-underline-offset:.27em}
+.download-feedback:hover,.download-feedback:focus-visible{color:#f3f8fc;text-decoration-color:currentColor}
+.download-feedback::after{content:'↗';font-size:.94em}
+@media(max-width:365px){.download-community-actions{column-gap:.76em}}
 .books a{display:inline-flex;align-items:center;min-height:44px}
 .plate.grille::after{background:linear-gradient(90deg,#090b0e 16%,#0a0d11ed 43%,#0a0d11c9 55%,transparent 81%),linear-gradient(0deg,#070709 4%,#090a0c 17%,transparent 58%)}
 @media (orientation:landscape) and (max-width:1130px){
@@ -549,6 +561,14 @@ if(!location.hash)document.documentElement.classList.add('starting');
           <p data-en="Start with a 128 or 256 sample buffer. Stability at 48 kHz with 64 samples is unverified.">버퍼는 128 또는 256샘플로 시작하세요. 48 kHz에서 64샘플은 안정성을 확인하지 못했습니다.</p>
         </div>
       </div>
+      <section class="download-community" aria-labelledby="downloadSupportTitle">
+        <h3 id="downloadSupportTitle" data-en="Support development">개발 후원</h3>
+        <p data-en="Your support helps fund development and testing for Texan Blue Hour, Buck Love, and the plug-ins we’ll build next.">보내주신 후원은 Texan Blue Hour와 Buck Love, 그리고 앞으로 만들 플러그인의 개발과 테스트에 사용됩니다.</p>
+        <div class="download-community-actions">
+          <a class="download-support" id="texanDownloadSupport" data-support href="../buck-love/support/shared/index.html?from=texan&amp;lang=ko" data-en-href="../buck-love/support/shared/index.html?from=texan&amp;lang=en" data-en="Support">후원하기</a>
+          <a class="download-feedback" id="texanFeedback" href="https://docs.google.com/forms/d/e/1FAIpQLSdrH9RDmvcyGDpwbMGJMqt0CZmcbZUZ99D1wB2dqrX3JrbCuw/viewform?usp=header" target="_blank" rel="noopener noreferrer" aria-label="Texan Blue Hour 피드백 보내기 (새 탭)" data-en-label="Send feedback for Texan Blue Hour (opens in a new tab)" data-en="Texan feedback">Texan 피드백 보내기</a>
+        </div>
+      </section>
       <details>
         <summary data-en="Installation instructions">설치 방법</summary>
         <p data-en="Use only the ZIPs from the official GitHub release. Extract the ZIP before installing.">공식 GitHub 릴리스에서 받은 ZIP만 사용하세요. 먼저 압축을 푸세요.</p>
