@@ -343,23 +343,30 @@ html:lang(en) body{word-break:normal}
 .instructions div>code{display:block;margin-bottom:.5em}
 .books{display:flex;align-items:center;gap:0 1.55em;flex-wrap:wrap;margin-top:.35em;font-weight:500;color:var(--ivory)}
 
-.download-community{display:grid;gap:.8em;margin:1.2em 0 0}
-.download-support-card,.download-feedback-panel{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:.70em 1em;border:1px solid;border-radius:8px;padding:clamp(13px,1.5vw,19px)}
-.download-support-card{border-color:#caaa794d;background:linear-gradient(135deg,#2a221af2,#181511f2 72%)}
-.download-support-card h3,.download-feedback-panel h3{margin:0;color:var(--ivory);font-weight:620;letter-spacing:-.025em}
-.download-support-card h3{font-size:clamp(20px,1.79vw,28px);line-height:1.15}
-.download-feedback-panel h3{font-size:1.08em}
-.download-community p{margin:.42em 0 0;max-width:36em;color:#c6c0b7;font-size:.93em;line-height:1.55}
-.download-support,.download-feedback{display:inline-flex;align-items:center;justify-content:center;justify-self:start;min-height:44px;gap:.52em;font-size:.95em;font-weight:650;white-space:nowrap}
-.download-support{color:#1b1510;background:#e8c69c;border:1px solid #f3d5ae85;border-radius:4px;padding:0 .88em}
-.download-support::after{content:'→';font-size:1.1em}
-.download-support:hover,.download-support:focus-visible{background:#f3ddbd}
-.download-feedback-panel{border-color:#b7cad12d;background:#11161bcf}
-.download-feedback{color:#c6d8e4;text-decoration:underline;text-decoration-color:#b9cddd66;text-underline-offset:.27em}
-.download-feedback:hover,.download-feedback:focus-visible{color:#f3f8fc;text-decoration-color:currentColor}
-.download-feedback::after{content:'↗';font-size:.94em}
-@media(max-width:680px){
-  .download-support-card,.download-feedback-panel{grid-template-columns:minmax(0,1fr);align-items:start;gap:.45em}
+.download-community{margin:1.45em 0 0}
+.download-support-card{position:relative;padding:1.05em 0 1.17em;border-top:1px solid #c2b19060}
+.download-support-card::before{content:"";position:absolute;top:-1px;left:0;width:2.4em;height:1px;background:#e0b985}
+.download-support-card .community-kicker{display:block;color:#ddba92;font:600 .76em/1.4 var(--display);letter-spacing:.14em}
+.download-support-card h3{margin:.22em 0 .33em;font-size:clamp(25px,2.15vw,35px);line-height:1.17;font-weight:580;letter-spacing:-.045em;color:#f1e6d5;text-wrap:balance}
+.download-support-card p{margin:0;max-width:42em;color:#d5cec3;font-size:.98em;line-height:1.62;text-wrap:pretty}
+.download-support-bottom{margin-top:.78em;display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;justify-content:start;gap:7px .88em}
+.download-support-bottom small{color:#bfb5a6;font-size:.82em;line-height:1.47;text-wrap:pretty}
+.download-support,.download-feedback{display:inline-flex;align-items:center;justify-content:center;justify-self:start;min-height:45px;gap:.5em;font-size:.95em;font-weight:630;white-space:nowrap}
+.download-support{color:#1c1712;background:#e7c8a2;border:1px solid #efcfab85;border-radius:4px;padding:0 .85em}
+.download-support::after{content:'→';font-size:1.08em}
+.download-support:is(:hover,:focus-visible){background:#f2dbbc}
+.download-launch{border-inline-start:1px solid #d5a87380;padding-inline-start:.7em;margin:.82em 0 -.06em;font-size:.89em;line-height:1.56;color:#d6cdc0}
+.download-launch strong{font-weight:640;color:#ead8bc}
+.download-launch small{display:block;margin-top:.18em;color:#b9b0a2;font-size:.98em;line-height:1.4}
+.download-feedback-panel{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:4px .75em;border-top:1px solid #90a9bb42;padding:.65em 0 .36em}
+.download-feedback-panel h3{margin:0;color:#d1e0e8;font-size:1.07em;line-height:1.25;font-weight:600}
+.download-feedback-panel p{margin:.23em 0 0;color:#b6c1c7;font-size:.88em;line-height:1.5;max-width:34em}
+.download-feedback{color:#c6dbe7;text-decoration:underline;text-decoration-color:#8baabc8c;text-underline-offset:.23em}
+.download-feedback:is(:hover,:focus-visible){color:#f3f8fc;text-decoration-color:currentColor}
+.download-feedback::after{content:'↗';font-size:.91em}
+@media(max-width:460px){
+  .download-support-bottom{grid-template-columns:minmax(0,1fr);gap:.49em}
+  .download-feedback-panel{align-items:start;gap:4px .65em}
 }
 .books a{display:inline-flex;align-items:center;min-height:44px}
 .plate.grille::after{background:linear-gradient(90deg,#090b0e 16%,#0a0d11ed 43%,#0a0d11c9 55%,transparent 81%),linear-gradient(0deg,#070709 4%,#090a0c 17%,transparent 58%)}
@@ -570,16 +577,19 @@ if(!location.hash)document.documentElement.classList.add('starting');
       </div>
       <div class="download-community">
         <section class="download-support-card" aria-labelledby="downloadSupportTitle">
-          <div>
-            <h3 id="downloadSupportTitle" data-en="Support plug-in development">플러그인 개발 후원</h3>
-            <p data-en="Your support helps fund development and testing for Texan Blue Hour, Buck Love, and the plug-ins we’ll build next.">보내주신 후원은 Texan Blue Hour와 Buck Love, 그리고 앞으로 만들 플러그인의 개발과 테스트에 사용됩니다.</p>
+          <span class="community-kicker" lang="en">SUPPORT DEVELOPMENT</span>
+          <h3 id="downloadSupportTitle" data-en="Take this tone to the next stage.">이 톤을 다음 무대까지.</h3>
+          <p data-en="Clear when you pick lightly, richer when you dig in. The next step is to measure real tubes and use those voltage and current readings to bring that response into the circuit model.">살짝 튕기면 맑고, 세게 치면 배음이 피어나게. 실제 진공관의 전압과 전류를 재서 그 차이를 회로 모델에 담는 게 다음 목표입니다.</p>
+          <div class="download-launch"><strong data-en="Full release">정식판 혜택</strong> <span data-en="When Texan Blue Hour’s full version launches, confirmed Texan supporters will receive it at no extra cost.">텍산 정식판이 나오면, 텍산 후원이 확인된 분께 추가 결제 없이 드립니다.</span><small data-en="No specific release date or features are guaranteed.">특정 출시일이나 기능을 보장하지는 않습니다.</small></div>
+          <div class="download-support-bottom">
+            <a class="download-support" id="texanDownloadSupport" data-support href="../buck-love/support/shared/index.html?from=texan&amp;lang=ko" data-en-href="../buck-love/support/shared/index.html?from=texan&amp;lang=en" data-en="Support development">개발 후원하기</a>
+            <small data-en="Contributions fund development and testing for Texan Blue Hour, Buck Love, and what we build next.">후원금은 Texan Blue Hour와 Buck Love, 그리고 앞으로 만들 플러그인의 개발과 테스트에 사용됩니다.</small>
           </div>
-          <a class="download-support" id="texanDownloadSupport" data-support href="../buck-love/support/shared/index.html?from=texan&amp;lang=ko" data-en-href="../buck-love/support/shared/index.html?from=texan&amp;lang=en" data-en="Support information">후원 안내 보기</a>
         </section>
         <section class="download-feedback-panel" aria-labelledby="downloadFeedbackTitle">
           <div>
             <h3 id="downloadFeedbackTitle" data-en="Anonymous feedback">익명 피드백</h3>
-            <p data-en="Tell us what worked well or what could be better in Texan Blue Hour.">Texan Blue Hour를 사용하면서 좋았던 점이나 개선할 점을 알려 주세요.</p>
+            <p data-en="How did it sound? Tell us what you’d keep or change.">소리는 어땠나요? 좋았던 점과 고칠 점을 알려 주세요.</p>
           </div>
           <a class="download-feedback" id="texanFeedback" href="https://docs.google.com/forms/d/e/1FAIpQLSdrH9RDmvcyGDpwbMGJMqt0CZmcbZUZ99D1wB2dqrX3JrbCuw/viewform?usp=header" target="_blank" rel="noopener noreferrer" aria-label="Texan Blue Hour 익명 피드백 보내기 (새 탭)" data-en-label="Send anonymous feedback for Texan Blue Hour (opens in a new tab)" data-en="Send feedback">피드백 보내기</a>
         </section>
