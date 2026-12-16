@@ -368,6 +368,9 @@ html:lang(en) body{word-break:normal}
   .download-support-bottom{grid-template-columns:minmax(0,1fr);gap:.49em}
   .download-feedback-panel{align-items:start;gap:4px .65em}
 }
+#download .download-contact{display:flex;align-items:center;flex-wrap:wrap;gap:0 .62em;margin:.30em 0 0;color:#b6c1c7;font-size:.88em}
+#download .download-contact a{display:inline-flex;align-items:center;min-height:44px;color:#c6dbe7;text-decoration:underline;text-decoration-color:#8baabc80;text-underline-offset:3px}
+#download .download-contact a:is(:hover,:focus-visible){color:#f3f8fc;text-decoration-color:currentColor}
 .books a{display:inline-flex;align-items:center;min-height:44px}
 .plate.grille::after{background:linear-gradient(90deg,#090b0e 16%,#0a0d11ed 43%,#0a0d11c9 55%,transparent 81%),linear-gradient(0deg,#070709 4%,#090a0c 17%,transparent 58%)}
 @media (orientation:landscape) and (max-width:1130px){
@@ -593,6 +596,7 @@ if(!location.hash)document.documentElement.classList.add('starting');
           </div>
           <a class="download-feedback" id="texanFeedback" href="https://docs.google.com/forms/d/e/1FAIpQLSdrH9RDmvcyGDpwbMGJMqt0CZmcbZUZ99D1wB2dqrX3JrbCuw/viewform?usp=header" target="_blank" rel="noopener noreferrer" aria-label="Texan Blue Hour 익명 피드백 보내기 (새 탭)" data-en-label="Send anonymous feedback for Texan Blue Hour (opens in a new tab)" data-en="Send feedback">피드백 보내기</a>
         </section>
+        <p class="download-contact"><span data-en="General inquiries">일반 문의</span> <a class="general-mail" href="mailto:mesmili135@gmail.com">mesmili135@gmail.com</a></p>
       </div>
       <details>
         <summary data-en="Installation instructions">설치 방법</summary>
