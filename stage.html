@@ -463,12 +463,10 @@ html.waiting body{background:#07101d}
 #entry.lit .lamp:before{animation:ts9-pilot-settle .33s ease-out both}
 @keyframes ts9-pilot-settle{from{transform:scale(1.22);opacity:1}to{transform:scale(1);opacity:.93}}
 @media(prefers-reduced-motion:reduce){#entry{transition:none}#entry.lit .lamp:before{animation:none}}
-.plate.desk img{object-position:97% center}
 @media(orientation:landscape){
  .plate.amps img{top:0;height:100%;width:92%;left:22%;object-position:25% 40%}
 }
 @media(orientation:portrait){
- .plate.desk img{object-position:97% center;top:1.5svh;height:46svh}
  .plate.amps img{object-position:30% center;top:3svh;height:44svh}
  .plate.grille::after{background:linear-gradient(#080c1155 5svh,#090b0f 35svh)}
 }
@@ -525,7 +523,7 @@ if(!location.hash)document.documentElement.classList.add('starting');
   <img hidden id="vv" src="assets/stage/Vibroverb-94c4980f82.webp" alt="Texan Vibro Bro 전면" data-en-alt="Texan Vibro Bro front panel" fetchpriority="low">
   <div class="plate closeup floor" aria-hidden="true"><img id="floor" src="assets/stage/StageTS9-cf516acbe4.webp" alt="MID SINGER M-9, GERM FACE와 TEX 와우" data-en-alt="MID SINGER M-9, GERM FACE and TEX wah" fetchpriority="low"></div>
   <div class="plate closeup amps" aria-hidden="true"><img id="live" src="assets/stage/consoul-approved-stage.webp" alt="두 앰프와 Vibe Tone 회전 스피커" data-en-alt="Two amps and the Vibe Tone rotary cabinet" fetchpriority="low"></div>
-  <div class="plate closeup desk" aria-hidden="true"><img id="desk" src="assets/stage/DeskChorus-2d9f66bf4e.webp" alt="DIMENSION T 코러스 랙" data-en-alt="DIMENSION T chorus rack" fetchpriority="low"></div>
+  <div class="plate closeup desk" aria-hidden="true"><img decoding="sync" id="desk" data-en-alt="Three-channel mixer with meters, EQ and faders" fetchpriority="low" src="assets/stage/mixer-7d143afeeb.png" alt="세 개의 미터와 채널별 EQ, 페이더가 있는 믹서"></div>
   <div class="plate strings" aria-hidden="true"><img decoding="sync" src="assets/stage/StageTS10-a31ccee405.webp" alt=""></div>
 
   <img hidden id="ten" src="assets/stage/TS10Detail-b23d38c7a8.webp" alt="MID SINGER · TS10">
@@ -555,7 +553,7 @@ if(!location.hash)document.documentElement.classList.add('starting');
     <h2 id="mix"><span data-lang="ko">세 스피커,<br><span>세 개의 페이더.</span></span><span data-lang="en">Three speakers.<br><span>Three faders.</span></span></h2>
     <p class="copy" data-en="Bring up the Vibratone without changing either amp’s level. Add Dimension D chorus and plate reverb to each channel.">SSS와 Vibroverb의 음량을 그대로 두고 Vibratone만 키울 수 있습니다. 각 채널에 Dimension D 코러스와 플레이트 잔향을 더해 보세요.</p>
     <div class="actions">
-      <button data-photo="desk" aria-haspopup="dialog" data-en="View chorus rack">코러스 랙 크게 보기</button>
+      <button data-photo="desk" aria-haspopup="dialog" data-en="View mixer">믹서 크게 보기</button>
       <a href="manual/index.html#console" data-en="Mixer guide">믹서 사용법</a>
     </div>
   </section>
@@ -673,7 +671,7 @@ if(!location.hash)document.documentElement.classList.add('starting');
   const main=get('main'),links=all('nav a'),scenes=all('.scene');
   const plates=['stage','floor','amps','desk','strings','grille'].map(name=>get('.plate.'+name));
   const dialog=get('dialog'),frame=get('.frame'),photo=frame.querySelector('img');
-  const captions={floor:english?'Pedalboard':'페달보드',live:'Dual Stage',desk:'DIMENSION T · DIM-103',ten:'TS10',sss:'SSS',vv:'Vibroverb'};
+  const captions={floor:english?'Pedalboard':'페달보드',live:'Dual Stage',desk:english?'Mixer':'믹서',ten:'TS10',sss:'SSS',vv:'Vibroverb'};
   let index=0,settled;
 
   function display(hash){
