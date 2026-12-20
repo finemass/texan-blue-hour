@@ -1,130 +1,491 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#0a1018">
-  <title>User manual · Texan Blue Hour</title>
-  <link rel="alternate" hreflang="ko" href="../../manual/index.html">
-  <link rel="stylesheet" href="../../manual/manual.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#090f19">
+<title>Texan Blue Hour · Player’s manual</title>
+<link rel="alternate" hreflang="ko" href="../../manual/index.html">
+<link rel="stylesheet" href="../../manual/manual.css">
+<script src="../../manual/reader.js" defer></script>
+<meta property="og:image" content="https://finemass.github.io/texan-blue-hour/assets/Backline-672992fc8d.jpg">
+<meta property="og:image:alt" content="Texan Blue Hour · Dual Stage">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://finemass.github.io/texan-blue-hour/assets/Backline-672992fc8d.jpg">
 </head>
 <body id="top">
-  <header>
-    <a href="../../stage.html?lang=en#top">← Overview</a>
-    <a href="quick-start-en.pdf" type="application/pdf" hreflang="en" target="_blank" rel="noopener noreferrer" aria-label="Quick start PDF · 3 pages (opens in a new tab)" title="Quick start PDF · 3 pages (opens in a new tab)">Quick start</a>
-    <a href="#contents">Contents</a>
-    <a href="../../manual/index.html" lang="ko" hreflang="ko">한국어</a>
-  </header>
-  <main>
-    <div class="title">
-      <p>User manual <span>Development version</span></p>
-      <h1 class="nameplate" lang="en"><span>Texan Blue Hour</span><svg viewBox="-2 -3 1119 106" aria-hidden="true" focusable="false" fill="currentColor" fill-rule="evenodd" stroke="currentColor" stroke-width="1.12" stroke-linejoin="round"><path transform="translate(0 0)" d="M0 0H66V34H55L54 16Q54 11 49 11H41V84Q41 89 46 89H52V100H14V89H20Q25 89 25 84V11H17Q12 11 12 16L11 34H0Z"/><path transform="translate(80 0)" d="M0 0H61V30H50L49 16Q49 11 44 11H25V43H34Q38 43 38 39V34H48V64H38V58Q38 54 34 54H25V89H45Q50 89 50 84L51 68H62V100H0V89H5Q9 89 9 85V15Q9 11 5 11H0Z"/><path transform="translate(156 0)" d="M1 0H34V11H31Q26 11 29 16L39 36L49 16Q52 11 47 11H44V0H71V11H68Q64 11 61 17L45 48L63 83Q66 89 70 89H72V100H39V89H42Q47 89 44 84L33 61L22 84Q19 89 24 89H27V100H0V89H2Q6 89 9 83L27 49L10 16Q8 11 4 11H1Z"/><path transform="translate(240 0)" d="M24 0H49L67 84Q68 89 72 89H75V100H42V89H47Q51 89 50 84L48 73H23L21 84Q20 89 24 89H28V100H0V89H3Q7 89 8 84ZM25 62H46L36 12H35Z"/><path transform="translate(328 0)" d="M0 0H26L54 69H55V16Q55 11 50 11H46V0H76V11H72Q67 11 67 16V100H51L22 29H21V84Q21 89 26 89H30V100H0V89H4Q9 89 9 84V16Q9 11 4 11H0Z"/><path transform="translate(448 0)" d="M0 0H35Q63 0 63 24Q63 42 48 47V48Q66 51 66 72Q66 100 36 100H0V89H5Q9 89 9 85V15Q9 11 5 11H0ZM25 11V43H33Q47 43 47 26Q47 11 33 11ZM25 54V89H34Q49 89 49 71Q49 54 34 54Z"/><path transform="translate(528 0)" d="M0 0H36V11H30Q25 11 25 16V89H42Q47 89 47 84L48 65H59V100H0V89H5Q9 89 9 85V15Q9 11 5 11H0Z"/><path transform="translate(600 0)" d="M0 0H33V11H29Q24 11 24 16V70Q24 89 38 89Q52 89 52 70V16Q52 11 47 11H43V0H73V11H69Q65 11 65 16V70Q65 101 37 101Q8 101 8 70V16Q8 11 4 11H0Z"/><path transform="translate(686 0)" d="M0 0H61V30H50L49 16Q49 11 44 11H25V43H34Q38 43 38 39V34H48V64H38V58Q38 54 34 54H25V89H45Q50 89 50 84L51 68H62V100H0V89H5Q9 89 9 85V15Q9 11 5 11H0Z"/><path transform="translate(792 0)" d="M0 0H33V11H29Q25 11 25 15V43H50V15Q50 11 46 11H42V0H75V11H70Q66 11 66 15V85Q66 89 70 89H75V100H42V89H46Q50 89 50 85V55H25V85Q25 89 29 89H33V100H0V89H5Q9 89 9 85V15Q9 11 5 11H0Z"/><path transform="translate(880 0)" d="M33.5 -1C56 -1 66 15 66 50S56 101 33.5 101S1 85 1 50S11 -1 33.5 -1ZM33.5 10C21 10 18 21 18 50S21 90 33.5 90S49 79 49 50S46 10 33.5 10Z"/><path transform="translate(959 0)" d="M0 0H33V11H29Q24 11 24 16V70Q24 89 38 89Q52 89 52 70V16Q52 11 47 11H43V0H73V11H69Q65 11 65 16V70Q65 101 37 101Q8 101 8 70V16Q8 11 4 11H0Z"/><path transform="translate(1045 0)" d="M0 0H36Q64 0 64 27Q64 47 47 53L61 84Q63 89 67 89H70V100H49L32 57H25V85Q25 89 29 89H34V100H0V89H5Q9 89 9 85V15Q9 11 5 11H0ZM25 11V46H33Q48 46 48 28Q48 11 33 11Z"/></svg></h1>
-    </div>
-    <nav id="contents" aria-label="Contents">
-      <ol>
-        <li><a href="#start">First sound</a></li>
-        <li><a href="#presets">Presets</a></li>
-        <li><a href="#input">Input &amp; power</a></li>
-        <li><a href="#pedals">Guitar &amp; pedals</a></li>
-        <li><a href="#wah">Wah &amp; MIDI</a></li>
-        <li><a href="#amps">Amps &amp; cabinets</a></li>
-        <li><a href="#console">Mixer &amp; Learn</a></li>
-        <li><a href="#fx">FX rack</a></li>
-        <li><a href="#help">Troubleshooting</a></li>
-      </ol>
-    </nav>
-    <article>
-      <div class="sheet">
-        <section id="start">
-          <h2>First sound</h2>
-          <ol>
-            <li>Turn down your monitors and plug your guitar into the instrument input on your interface. In your DAW, insert the plug-in on a track fed by that input and enable input monitoring. For one guitar, use a mono input and stereo output. The rig averages the two sides of a stereo input.</li>
-            <li>Choose <b>1985 Dallas</b> at the top left. Strum as hard as you will during the song. Set the interface gain to avoid clipping, then use <b>INPUT TRIM</b> at the bottom left to set how hard you drive the pedals and amps.</li>
-            <li>Slowly raise <b>MASTER</b> at the top right. <b>IN</b> shows the signal after trim. <b>OUT</b> shows the level just before output protection. If either reaches 0 dBFS, <a href="#help">OVER</a> replaces OUT.</li>
-          </ol>
-          <p>Open <b>Tuner</b> at the top and pick one string at a time to check tuning. Drag knobs up or down. Hold <kbd>Shift</kbd> for fine adjustments. Double-click a knob to reset it. Press <kbd>Esc</kbd> to close a panel or leave a close-up.</p>
-        </section>
-        <section id="presets">
-          <h2>Try the five presets</h2>
-          <p>Save your session before switching. Input calibration, wah MIDI mapping, INPUT TRIM and MASTER carry over between presets.</p>
-          <dl>
-            <dt>1985 Dallas</dt><dd>Both amps, a TS9 and a little plate reverb. Play the same riff with the TS9 footswitch on and off.</dd>
-            <dt>1984 Studio Solo</dt><dd>Sustain a note and hold <b>Solo ride</b> to hear Dimension D in mode 2. Release it and the return drops back to zero.</dd>
-            <dt>1984 Rotary</dt><dd>The SSS plays alongside the rotary cabinet. Let a chord ring and click <b>Pedals → Fast</b> to hear the rotor accelerate.</dd>
-            <dt>1988 Fuzz</dt><dd>The Fuzz Face and TS10 are both on. Switch off just the TS10 and listen for the change in the texture of the fuzz.</dd>
-            <dt>Guitar Volume</dt><dd>Start with fuzz on and guitar volume at 8. Click the plug-in window, then press <kbd>V</kbd> to compare it with 10.</dd>
-          </dl>
-        </section>
-        <section id="input">
-          <h2>Input and pedal power</h2>
-          <p>In <b>Settings → Input</b>, set <b>Full-scale input</b> to your interface’s maximum instrument level in dBu at the gain used for recording. Turn down your monitors before enabling <b>Calibrate input level</b>. Leave calibration off if you don’t know that value.</p>
-          <p>Match <b>Pickup type</b> and <b>Position</b> to your guitar. Check the input impedance and combined cable and interface capacitance. Choose <b>Off</b> for active pickups or a buffered signal. <b>Passive DI</b> and <b>Volume and tones at 10</b> are reminders to check how you recorded the take.</p>
-          <p>In <b>Settings → Pedals</b>, leave <b>Battery power</b> off for regulated 9 V. Turn it on to set each cell’s resting voltage from 6 to 9.6 V. While you play, <b>SUPPLY</b> shows the voltage under load and <b>LIVE DROP</b> shows the drop. A dash means there’s no live reading.</p>
-        </section>
-      </div>
-      <div class="sheet">
-        <section id="pedals">
-          <h2>Guitar and pedals</h2>
-          <p>In <b>Pedals</b>, click a footswitch and check the lights below the board. Click <b>TS9</b> or <b>TS10</b> below to zoom in and switch models. Click <b>Back</b> to return.</p>
-          <p>In <b>Setup → Fuzz Face</b>, press <kbd>V</kbd> to switch guitar volume and both tones between your settings and 10. Reassign it under <b>Guitar shortcut</b>. For bias, open <b>Bias &amp; power</b>, enable <b>Footswitch</b> and watch Q2 voltage as you adjust <b>Q2 bias trim</b>.</p>
-          <p>Choose fuzz or drive first in <b>Setup → Tube Screamer → TS placement</b>. Under <b>Bypass</b>, <b>Loop out</b> disconnects the pedal when off. <b>Buffered</b> leaves its buffer in.</p>
-        </section>
-        <section id="wah">
-          <h2>Wah and MIDI</h2>
-          <p><b>Pedals → Auto Wah</b> follows picking accents. In <b>Setup → VOX V846</b>, set sensitivity with <b>Threshold</b> and time open with <b>Phrase hold</b>. <b>Use MIDI</b> leaves the wah on.</p>
-          <h3>Connect an expression pedal</h3>
-          <ol>
-            <li>Route MIDI to the plug-in in your host. In <b>VOX V846</b>, set <b>Wah mode</b> to <b>MIDI</b>. Enable <b>Wah on</b> and <b>Receive MIDI</b>.</li>
-            <li>Click <b>Learn CC</b>. Send three distinct values from one pedal on one channel. Avoid CC11 (guitar volume) and CC64 (Solo ride).</li>
-            <li>Hold fully back for at least 0.1 seconds and click <b>Set heel</b>. Repeat fully forward with <b>Set toe</b> within 20 seconds. Capture each end within 5 seconds of its last message. Cover at least 25% of the full range.</li>
-          </ol>
-          <p class="note"><b>Wah held</b> means the rig has bypassed the wah to prevent oscillation with the fuzz. Select <b>VOX V846 → Fuzz order → Fuzz into wah</b> to use both.</p>
-        </section>
-        <section id="amps">
-          <h2>Two amps and a rotary speaker</h2>
-          <p>In <b>Amps → Dual Stage</b>, click an amp once for power or twice to zoom in. Sweep <b>Blend</b> from left (SSS) to right (Vibroverb) as you play. Mix them in the middle.</p>
-          <p>For tremolo on the <b>Vibroverb</b>, turn off <b>Diaz Mod</b>, select <b>Vibrato</b>, raise <b>Intensity</b> above zero and set <b>Speed</b>. <b>Normal</b> bypasses spring reverb and tremolo. Diaz Mod locks the amp to Vibrato and disconnects tremolo.</p>
-          <p>In <b>Settings → Studio → Vibratone</b>, choose <b>Off</b> for the fixed 15-inch speaker, <b>Dedicated</b> for the rotary 10-inch or <b>Fender</b> for both. The SSS stays independent. Drag <b>Vibratone</b> in <b>Amps</b> to enable Vibroverb in Fender mode and mix from fixed (0%) to rotary (100%). At 50% both retain their original gain.</p>
-          <p>Toggle the rotor with the cabinet or <b>Pedals → Vibratone</b>. The <b>Fast</b> light shows target speed. The rotor takes time to catch up.</p>
-          <h3>Change a cabinet IR</h3>
-          <p>In an amp close-up, load a cabinet impulse response via <b>IR &amp; Studio → Load WAV IR</b>. Use <b>Restore Built-in</b> to revert, <b>Bypass Cabinet IR</b> to bypass one amp’s IR or <b>Global IR Bypass</b> for both. The graph shows the preamp only.</p>
-          <p>If <b>Speaker Drive</b> is inactive, enable <b>Reactive Load</b> and select <b>M7 Coupled</b> on the SSS or <b>Power Amp</b> on the Vibroverb.</p>
-        </section>
-      </div>
-      <div class="sheet">
-        <section id="console">
-          <h2>Mixer and compressor setup</h2>
-          <p>In <b>Console</b>, channel 1 is SSS, 2 is the fixed Vibroverb speaker and 3 is Vibratone. Drag the faders horizontally to balance them. Clicking a knob or fader selects that channel for <b>EQ curve</b> and <b>Learn 2 dB</b>.</p>
-          <p class="note">Turning on <b>1 + 2 + 3</b> immediately copies the selected channel’s linked settings, including EQ and fader, to both other channels. Unlinking keeps those changes.</p>
-          <h3>Read the meters</h3>
-          <p>Open <b>Meter Detail</b> to compare channels. <b>FADER</b> shows the gain you set in dB. <b>RMS</b> and <b>PEAK</b> show the 300 ms RMS level and peak in dBFS after fader, pan, CUT and SOLO. <b>COMP</b> and <b>GATE</b> or <b>EXP</b> show how many dB each stage takes off.</p>
-          <h3>Set compression from your loudest phrase</h3>
-          <ol>
-            <li>To adjust just one channel, unlink the strips and select it. Choose <b>SSL E</b> and turn off <b>SC Listen</b>.</li>
-            <li>Click <b>Learn 2 dB</b> and play your loudest phrase for 5 seconds. Click <b>Apply</b> to finish early. When linked, Learn uses the highest detector reading across all three channels.</li>
-            <li>On success, Learn enables dynamics and sets the threshold, adjusting the ratio if needed, to reduce that phrase by about 2 dB. Play it again and check <b>COMP</b>. Harder playing can exceed 2 dB of reduction.</li>
-          </ol>
-        </section>
-        <section id="fx">
-          <h2>FX rack and returns</h2>
-          <p>First raise the <b>Dimension</b> or <b>Plate</b> send on the channel. Click <b>FX Rack →</b> on the right to adjust returns. Use <b>← Mixer</b> on the left to go back.</p>
-          <p>For <b>Dimension D</b>, turn on power, disengage <b>Bypass</b> and pick a mode from 1 to 4. In <b>Settings → Studio</b>, set the usual chorus amount with <b>Return</b>. <b>Ride level</b> takes its place while you hold <b>Solo ride</b>.</p>
-          <p>Use <b>Plate return</b> for reverb amount and <b>Plate decay</b> for length. Play short, separated notes and shorten the tail until the next attack comes through clearly.</p>
-        </section>
-        <section id="help">
-          <h2>Troubleshooting</h2>
-          <dl>
-            <dt>No sound</dt><dd>If IN is still, check track input and monitoring. In standalone mode, check the device and <b>Mute Audio Input</b> under <b>Settings → Audio / MIDI</b>. If only IN moves, check amp power, Blend, CUT, SOLO, faders and MASTER.</dd>
-            <dt>OVER lights up</dt><dd>If <b>Settings → Input</b> shows <b>INPUT CLIPPED</b>, lower the interface gain. Re-record a clipped take. Lower INPUT TRIM for a hot IN reading or MASTER if only the output is too high.</dd>
-            <dt>Fixed speaker silent</dt><dd>Dedicated silences the fixed Vibroverb cabinet and its room. Choose Fender and try Vibratone at 50%.</dd>
-            <dt>The IR changed</dt><dd>If a saved WAV is unavailable, the built-in IR takes over. Reload the WAV for that amp and save the session.</dd>
-            <dt>Learn made no change</dt><dd>Silence or an out-of-range signal leaves settings intact. Check the channel input, SSL E and SC Listen, then try again.</dd>
-            <dt>Audio drops out</dt><dd>Increase the audio buffer by one step in your DAW, or in <b>Settings → Audio / MIDI</b> in standalone mode. A larger buffer adds latency.</dd>
-          </dl>
-        </section>
-      </div>
-    </article>
-  </main>
-  <footer><a href="../../stage.html?lang=en#top">← Overview</a><a href="#top">Back to top ↑</a></footer>
+<header><nav aria-label="Manual navigation">
+  <a data-back href="../../stage.html?lang=en#top">Overview</a>
+  <a href="#contents">Contents</a>
+  <div class="paging" hidden>
+    <a id="prev" href="#cover">Prev</a>
+    <label><span id="count">01 / 32</span>
+    <select id="jump" aria-label="Go to page">
+      <option value="cover">01  ·  Cover</option>
+      <option value="contents">02  ·  Contents</option>
+      <option value="start">03  ·  Your first sound</option>
+      <option value="levels">04  ·  Where to change level</option>
+      <option value="input">05  ·  Match the recorded guitar</option>
+      <option value="presets">06  ·  Five ways to hear the rig</option>
+      <option value="pedals">07  ·  Follow the pedalboard</option>
+      <option value="guitar">08  ·  Clean up with guitar volume</option>
+      <option value="fuzz">09  ·  Fuzz and transistor bias</option>
+      <option value="tube">10  ·  Compare TS9 and TS10</option>
+      <option value="power">11  ·  Three pedal supplies</option>
+      <option value="wah">12  ·  Make the wah follow your pick</option>
+      <option value="midi">13  ·  Connect an expression pedal</option>
+      <option value="control">14  ·  Wah switching and response</option>
+      <option value="amps">15  ·  Blend the two amplifiers</option>
+      <option value="sss">16  ·  SSS input and output</option>
+      <option value="tone">17  ·  Shape the SSS filters</option>
+      <option value="vv">18  ·  Two Vibroverb channels</option>
+      <option value="tremolo">19  ·  Spring and tremolo</option>
+      <option value="vibratone">20  ·  Blend the rotating speaker</option>
+      <option value="cab">21  ·  Change a cabinet IR</option>
+      <option value="speaker">22  ·  Power stage and speaker drive</option>
+      <option value="space">23  ·  Separate three kinds of reverb</option>
+      <option value="console">24  ·  Balance three speaker paths</option>
+      <option value="eq">25  ·  Filters and four-band EQ</option>
+      <option value="dyn">26  ·  Shape attack and decay</option>
+      <option value="learn">27  ·  Learn from a loud phrase</option>
+      <option value="meters">28  ·  Read the meters</option>
+      <option value="fx">29  ·  Bring in chorus for a solo</option>
+      <option value="plate">30  ·  Plate level and decay</option>
+      <option value="find">31  ·  Find the right control</option>
+      <option value="help">32  ·  Silence, clipping and clicks</option>
+    </select></label>
+    <a id="next" href="#contents">Next</a>
+  </div>
+  <a href="en.pdf" type="application/pdf" download>PDF</a>
+  <a data-lang href="../../manual/index.html" lang="ko" hreflang="ko">한국어</a>
+</nav></header>
+<main>
+<section id="cover" class="page" aria-labelledby="cover-title">
+  <div class="running"><a href="#cover" lang="en">Texan <em>Blue Hour</em></a><span lang="en">PLAYER’S MANUAL</span></div>
+  <h1 id="cover-title"><img src="../../manual/signature.svg" alt="Texan Blue Hour"></h1>
+  <p class="subtitle">Player’s manual  ·  v0.1.1 Beta</p>
+  <img class="hero" src="../../assets/stage/consoul-approved-stage.webp" alt="Vibroverb, King Tone Consoul, Vibratone and guitar from left to right">
+  <h2>Strike a chord and mute the strings.</h2>
+  <p>If the attack is too rough, ease back TS9 Drive. If the tail lingers after the stop, shorten plate Decay. To keep both sounds and simply play more quietly, turn down MASTER at top right.</p>
+  <p class="edition">Follow the v0.1.1 menus. GERM FACE, TEX, Vibro Bro, Vibe Tone and DIMENSION T are revised artwork. The private cabinet selector and Chamber are outside this release.</p><div class="shortcuts"><a href="#start"><small>03</small>Start</a><a href="#pedals"><small>07</small>Pedals</a><a href="#amps"><small>15</small>Amps</a><a href="#console"><small>24</small>Console</a></div>
+  <div class="actions"><a href="#contents">All chapters</a><a data-guide href="quickstart.html#start">Quick start guide</a><a href="#find">Quick find</a><a href="quick-start-en.pdf" type="application/pdf" download>Quick start PDF</a></div>
+  <footer><span>v0.1.1 Beta</span><a href="#contents">Contents</a><span>01 <i></i> 32</span></footer>
+</section>
+<section id="contents" class="page" aria-labelledby="contents-title">
+  <div class="running"><a href="#cover" lang="en">Texan <em>Blue Hour</em></a><span lang="en">INDEX  /  01 – 32</span></div>
+  <h2 id="contents-title">Contents</h2>
+  <p class="intro">Select a title to jump to that page. In the web edition, select a photo to see the full panel.</p>
+  <div class="columns"><div><div><h3>First session</h3><a href="#start"><small>03</small><span>Your first sound</span></a>
+<a href="#levels"><small>04</small><span>Where to change level</span></a>
+<a href="#input"><small>05</small><span>Match the recorded guitar</span></a>
+<a href="#presets"><small>06</small><span>Five ways to hear the rig</span></a></div>
+<div><h3>Guitar and pedals</h3><a href="#pedals"><small>07</small><span>Follow the pedalboard</span></a>
+<a href="#guitar"><small>08</small><span>Clean up with guitar volume</span></a>
+<a href="#fuzz"><small>09</small><span>Fuzz and transistor bias</span></a>
+<a href="#tube"><small>10</small><span>Compare TS9 and TS10</span></a>
+<a href="#power"><small>11</small><span>Three pedal supplies</span></a></div>
+<div><h3>Wah and MIDI</h3><a href="#wah"><small>12</small><span>Make the wah follow your pick</span></a>
+<a href="#midi"><small>13</small><span>Connect an expression pedal</span></a>
+<a href="#control"><small>14</small><span>Wah switching and response</span></a></div>
+<div><h3>Amps and rotor</h3><a href="#amps"><small>15</small><span>Blend the two amplifiers</span></a>
+<a href="#sss"><small>16</small><span>SSS input and output</span></a>
+<a href="#tone"><small>17</small><span>Shape the SSS filters</span></a></div>
+
+
+</div><div>
+
+
+<div><h3>Amps and rotor  ·  continued</h3><a href="#vv"><small>18</small><span>Two Vibroverb channels</span></a>
+<a href="#tremolo"><small>19</small><span>Spring and tremolo</span></a>
+<a href="#vibratone"><small>20</small><span>Blend the rotating speaker</span></a></div>
+<div><h3>Cabinets and rooms</h3><a href="#cab"><small>21</small><span>Change a cabinet IR</span></a>
+<a href="#speaker"><small>22</small><span>Power stage and speaker drive</span></a>
+<a href="#space"><small>23</small><span>Separate three kinds of reverb</span></a></div>
+<div><h3>Console and effects</h3><a href="#console"><small>24</small><span>Balance three speaker paths</span></a>
+<a href="#eq"><small>25</small><span>Filters and four-band EQ</span></a>
+<a href="#dyn"><small>26</small><span>Shape attack and decay</span></a>
+<a href="#learn"><small>27</small><span>Learn from a loud phrase</span></a>
+<a href="#meters"><small>28</small><span>Read the meters</span></a>
+<a href="#fx"><small>29</small><span>Bring in chorus for a solo</span></a>
+<a href="#plate"><small>30</small><span>Plate level and decay</span></a></div>
+<div><h3>Reference</h3><a href="#find"><small>31</small><span>Find the right control</span></a>
+<a href="#help"><small>32</small><span>Silence, clipping and clicks</span></a></div></div></div>
+  <footer><span>v0.1.1 Beta</span><a href="#contents">Contents</a><span>02 <i></i> 32</span></footer>
+</section>
+<section id="start" class="page" aria-labelledby="start-title">
+  <div class="running"><a href="#cover" lang="en">Texan <em>Blue Hour</em></a><span lang="en">START  /  AUDIO</span></div>
+  <h2 id="start-title">Your first sound</h2>
+  <p class="intro">Plug the guitar into the instrument input and turn down your monitors. Pluck a single string to trace it through the rig.</p>
+  <div class="install"><p><b>macOS 14.4+ · Apple silicon</b>　Standalone / AU / VST3<br><b>Windows x64</b>　Standalone / VST3<br>Extract the ZIP, copy the formats you need as shown in README.txt and rescan in your DAW.</p></div><dl><div><dt>DAW<small>Audio / MIDI</small></dt><dd>Insert the plug-in on an audio track. Select the guitar input, enable input monitoring and choose the device and buffer in your host.</dd></div>
+<div><dt>Standalone<small>Settings → Audio / MIDI</small></dt><dd>Select input and output devices in the app. Check Mute Audio Input if silent. Direct monitoring on the interface adds a second, dry guitar.</dd></div>
+<div><dt>Bus Layout<small>1 In · 2 Out</small></dt><dd>Use a mono input and stereo output for one guitar. A stereo input is averaged before the pedals. Feeding just one side of that pair reduces the level.</dd></div>
+<div><dt>1985 Dallas<small>IN → OUT</small></dt><dd>Choose the preset at top left. Set interface gain so the hardest chord stays clean at the input. When both meters move, raise MASTER slowly.</dd></div>
+<div><dt>Tuner<small>A4 = 440 Hz</small></dt><dd>Mute the other strings. Match the note first, then the cents. Negative is flat, positive is sharp. The six names above the note are a half-step-down reference.</dd></div><div><dt>Screen and tuner<small>Full · F11</small></dt><dd>In standalone, use Full or F11 to toggle full screen. Mute the other strings. The tuner readout turns gold within 4 cents of the nearest note.</dd></div></dl>
+  <aside><a href="#levels">04  ·  Where to change level</a><p>Drag knobs vertically. Hold Shift for finer moves and double-click to reset. Esc closes the frontmost panel.</p></aside>
+  <footer><span>v0.1.1 Beta</span><a href="#contents">Contents</a><span>03 <i></i> 32</span></footer>
+</section>
+<section id="levels" class="page" aria-labelledby="levels-title">
+  <div class="running"><a href="#cover" lang="en">Texan <em>Blue Hour</em></a><span lang="en">START  /  LEVELS</span></div>
+  <h2 id="levels-title">Where to change level</h2>
+  <p class="intro">Loop a short riff. Match loudness after each change so a louder take does not win by default.</p>
+  <div class="flow"><span>INPUT TRIM</span><i>›</i><span>Pedals</span><i>›</i><span>Amps</span><i>›</i><span>Faders</span><i>›</i><span>MASTER</span></div><dl><div><dt>INPUT TRIM<small>−24 … +24 dB</small></dt><dd>Sets the level hitting the pedals. Alternate light and heavy strokes. Raise it until the loud ones break up while the softer ones still sound clear.</dd></div>
+<div><dt>Volume · Level<small>0 … 10</small></dt><dd>Fuzz Volume and TS Level can push the next device harder. Turn one down if the amp breaks up too much only when that pedal is engaged.</dd></div>
+<div><dt>SSS · Vibroverb<small>−90 … +10 dB</small></dt><dd>The two amp levels below the stage are console faders 1 and 2. Use them to balance the fixed speakers without changing amp drive. The rotor has fader 3.</dd></div>
+<div><dt>Blend<small>0 … 100%</small></dt><dd>Moves between SSS and the Vibroverb family. At 50% each path keeps its own gain. Their perceived volumes may still differ.</dd></div>
+<div><dt>MASTER<small>−60 … +12 dB</small></dt><dd>Sets the final mix level at top right. Lowering it preserves the sound of an overdriven input stage, including unwanted distortion recorded upstream.</dd></div></dl>
+  <aside><a href="#input">05  ·  Match the recorded guitar</a><p>The IN meter shows the signal after trim. IN ! warns of clipping before trim, TRIM ! after trim and OUT ! at the final output.</p></aside>
+  <footer><span>v0.1.1 Beta</span><a href="#contents">Contents</a><span>04 <i></i> 32</span></footer>
+</section>
+<section id="input" class="page" aria-labelledby="input-title">
+  <div class="running"><a href="#cover" lang="en">Texan <em>Blue Hour</em></a><span lang="en">SETTINGS  /  INPUT</span></div>
+  <h2 id="input-title">Match the recorded guitar</h2>
+  <p class="intro">Open Settings → Input. Match the conditions of the original recording. Input voltage and pickup loading are independent.</p>
+  <div class="flow"><span>Settings</span><i>›</i><span>Input</span><i>›</i><span>Full-scale input</span><i>›</i><span>Applied gain</span></div><dl><div><dt>Full-scale input<small>−12 … +24 dBu</small></dt><dd>Enter the interface’s maximum instrument level at the gain used for recording. Look for its input specification. A DAW peak reading or gain knob setting cannot substitute for it.</dd></div>
+<div><dt>Calibrate input level<small>0 dBu ≈ 1.096 V peak</small></dt><dd>Turn the monitors down, enable calibration and check Applied gain. Leave it off when the specification is unknown. With calibration off, 0 dBFS represents 1 V peak.</dd></div>
+<div><dt>Pickup type<small>Single Coil · Humbucker · Off</small></dt><dd>Match the pickup type and Position for a passive guitar. Humbucker uses representative values. Choose Off for active pickups or a signal captured through a buffer.</dd></div>
+<div><dt>Interface impedance<small>100 … 5,000 kΩ</small></dt><dd>Enter the load of the recorded input. Cable + interface takes the sum of cable and input capacitance. The panel already adds the pickup’s capacitance to the total.</dd></div>
+<div><dt>Recording checks<small>Passive DI · Volume and tones at 10</small></dt><dd>Use these as notes about the take. Ticking either box cannot undo volume or tone changes made on the guitar during recording.</dd></div></dl>
+  <aside><a href="#guitar">08  ·  Clean up with guitar volume</a><p>If INPUT CLIPPED appears, lower interface gain, choose Clear clip and repeat your hardest stroke.</p></aside>
+  <footer><span>v0.1.1 Beta</span><a href="#contents">Contents</a><span>05 <i></i> 32</span></footer>
+</section>
+<section id="presets" class="page" aria-labelledby="presets-title">
+  <div class="running"><a href="#cover" lang="en">Texan <em>Blue Hour</em></a><span lang="en">START  /  PRESETS</span></div>
+  <h2 id="presets-title">Five ways to hear the rig</h2>
+  <p class="intro">Save the session before switching at top left. Play the same two bars at the same intensity for every comparison.</p>
+  <div class="flow"><span>1985 Dallas</span><i>›</i><span>1984 Studio Solo</span><i>›</i><span>1984 Rotary</span><i>›</i><span>1988 Fuzz</span><i>›</i><span>Guitar Volume</span></div><dl><div><dt>1985 Dallas<small>TS9 · Plate</small></dt><dd>Both amps, TS9 and a little plate. Play short bass notes and toggle the TS9. Listen separately for the midrange push and the tail after the stop.</dd></div>
+<div><dt>1984 Studio Solo<small>Dimension D · 2</small></dt><dd>Sustain a note and hold Solo ride. Hear the mode 2 chorus spread out, then release the button to return to the preset’s zero chorus return.</dd></div>
+<div><dt>1984 Rotary<small>Dedicated</small></dt><dd>The TS is off. SSS plays alongside the rotating 10-inch speaker. Hold a chord, press Fast on the pedalboard and press again about seven seconds later.</dd></div>
+<div><dt>1988 Fuzz<small>Fuzz Face · TS10</small></dt><dd>Both pedals are on, with TS10 Drive at 8. Bypass just the TS10. Compare the leading edge of each note with and without the second drive stage.</dd></div>
+<div><dt>Guitar Volume<small>8 → 10</small></dt><dd>Fuzz is on, the TS is off and guitar volume is 8. Click the plug-in window and press V to compare with 10. Press again to restore the previous values.</dd></div></dl>
+  <aside><a href="#pedals">07  ·  Follow the pedalboard</a><p>Input calibration, wah MIDI mapping, battery settings, INPUT TRIM and MASTER survive preset changes.</p></aside>
+  <footer><span>v0.1.1 Beta</span><a href="#contents">Contents</a><span>06 <i></i> 32</span></footer>
+</section>
+<section id="pedals" class="page" aria-labelledby="pedals-title">
+  <div class="running"><a href="#cover" lang="en">Texan <em>Blue Hour</em></a><span lang="en">PEDALS  /  SIGNAL PATH</span></div>
+  <h2 id="pedals-title">Follow the pedalboard</h2>
+  <p class="intro">Open Pedals. The wah sits on the right, with the red fuzz and green TS to its left. Check Setup for the actual signal order.</p>
+  <div class="figures"><button class="frame" type="button" aria-haspopup="dialog" aria-label="Enlarge · TS9 · GERM FACE · TEX"><img src="../../assets/stage/StageTS9-cf516acbe4.webp" alt="TS9 · GERM FACE · TEX"></button></div><dl><div><dt>Footswitch<small>V846 · Fuzz Face · TS</small></dt><dd>Click the tread or switch on the photograph. Check the lights by the names below. The two switches in the separate oval box control the rotating speaker and Fast.</dd></div>
+<div><dt>Setup<small>VOX V846 · Fuzz Face · Tube Screamer</small></dt><dd>Choose Setup at the bottom and select a device. The board remembers your last tab. Opening Setup from an enlarged TS takes you directly to that model.</dd></div>
+<div><dt>TS placement<small>Fuzz first · TS first</small></dt><dd>Choose Fuzz first to place the TS downstream. With TS first and the drive or its buffer connected, the order is wah, TS, fuzz.</dd></div>
+<div><dt>Fuzz order<small>Fuzz into wah</small></dt><dd>Select this on the VOX V846 tab to sweep the harmonics made by the fuzz. With Fuzz first and all three active the order is fuzz, wah, TS.</dd></div>
+<div><dt>Wah held<small>Protected bypass</small></dt><dd>The rig bypasses only the wah if a direct connection to the fuzz could oscillate. Choose Fuzz into wah or switch off the fuzz and check again.</dd></div></dl>
+  <aside><a href="#tube">10  ·  Compare TS9 and TS10</a><p>The TS9 or TS10 name opens a close-up. Use Back to return. With Setup open over a close-up, press Esc twice.</p></aside>
+  <footer><span>v0.1.1 Beta</span><a href="#contents">Contents</a><span>07 <i></i> 32</span></footer>
+</section>
+<section id="guitar" class="page" aria-labelledby="guitar-title">
+  <div class="running"><a href="#cover" lang="en">Texan <em>Blue Hour</em></a><span lang="en">PEDALS  /  GUITAR</span></div>
+  <h2 id="guitar-title">Clean up with guitar volume</h2>
+  <p class="intro">Open Pedals → Setup → Fuzz Face. The three pale knobs at the top belong to the guitar. The lower Volume sets the output of the fuzz.</p>
+  <div class="flow"><span>Guitar Vol</span><i>›</i><span>Tone 1 + 2</span><i>›</i><span>V</span><i>›</i><span>Restore guitar</span></div><dl><div><dt>Volume<small>0 … 10</small></dt><dd>Engage fuzz, play a chord and roll down from 10 to 8. Listen to the gritty overtones fade with level. Match the listening volume at MASTER before judging the change.</dd></div>
+<div><dt>Tone 1 · Tone 2<small>0 … 10</small></dt><dd>Stay on one pickup and lower each tone in turn. Their effect depends on pickup selection. Find the control that rounds the pick attack and revisit volume.</dd></div>
+<div><dt>Position<small>Bridge · B + M · Middle · M + N · Neck</small></dt><dd>Start with the recorded position and try the adjacent combination. This changes the model’s loading. It cannot recover string motion absent from the original DI.</dd></div>
+<div><dt>Guitar shortcut<small>V</small></dt><dd>Vol + tones to 10 temporarily opens all three controls. Restore guitar brings the stored settings back. Remap or disable the key, or click the button if the host takes focus.</dd></div>
+<div><dt>Pickups &amp; DI<small>R · L · C</small></dt><dd>Adjust each pickup’s resistance, inductance and capacitance, plus the tone capacitor. Without measured values, start with just Pickup type and Position.</dd></div></dl>
+  <aside><a href="#fuzz">09  ·  Fuzz and transistor bias</a><p>Send CC11 to control guitar volume. If the full-guitar override is active, press Restore guitar first.</p></aside>
+  <footer><span>v0.1.1 Beta</span><a href="#contents">Contents</a><span>08 <i></i> 32</span></footer>
+</section>
+<section id="fuzz" class="page" aria-labelledby="fuzz-title">
+  <div class="running"><a href="#cover" lang="en">Texan <em>Blue Hour</em></a><span lang="en">PEDALS  /  FUZZ FACE</span></div>
+  <h2 id="fuzz-title">Fuzz and transistor bias</h2>
+  <p class="intro">Find Fuzz on the right and Volume on the left of the red pedal. Bypass the TS and wah while listening to the decay.</p>
+  <div class="flow"><span>Setup</span><i>›</i><span>Fuzz Face</span><i>›</i><span>Footswitch</span><i>›</i><span>Q1 · Q2 · Cell</span></div><dl><div><dt>Fuzz<small>0 … 10</small></dt><dd>Raise it as a single note rings. Compare the burst at the start with the grain that remains as the note dies away.</dd></div>
+<div><dt>Volume<small>0 … 10</small></dt><dd>Sets output after the fuzz. If the next pedal or amplifier starts to compress too heavily, keep the Fuzz setting and reduce Volume.</dd></div>
+<div><dt>Bias &amp; power<small>Footswitch</small></dt><dd>Open Setup → Fuzz Face. Turn on Footswitch with audio running. Q1 and Q2 show transistor voltages, Cell the supply. A dash means the reading is unavailable.</dd></div>
+<div><dt>Q2 bias trim<small>2 … 30 kΩ</small></dt><dd>Note the starting value. Move in small steps, checking Q2 and the point at which a fading note cuts out. The control sets resistance, the readout shows voltage.</dd></div>
+<div><dt>Temperature<small>5 … 60 °C</small></dt><dd>Temperature and cell voltage also affect bias. Hold both constant during a comparison. Use Transistors for detailed device parameters.</dd></div></dl>
+  <aside><a href="#power">11  ·  Three pedal supplies</a><p>Roll back guitar volume and play again. Two settings that sound alike on a loud chord may decay quite differently.</p></aside>
+  <footer><span>v0.1.1 Beta</span><a href="#contents">Contents</a><span>09 <i></i> 32</span></footer>
+</section>
+<section id="tube" class="page" aria-labelledby="tube-title">
+  <div class="running"><a href="#cover" lang="en">Texan <em>Blue Hour</em></a><span lang="en">PEDALS  /  TUBE SCREAMER</span></div>
+  <h2 id="tube-title">Compare TS9 and TS10</h2>
+  <p class="intro">Double-click the TS body or select its name under the board. Switch models at the lower right of the close-up.</p>
+  <div class="figures"><button class="frame" type="button" aria-haspopup="dialog" aria-label="Enlarge · TS9 · MID SINGER"><img src="../../assets/stage/TS9Detail-b110b81a02.webp" alt="TS9 · MID SINGER"></button><button class="frame" type="button" aria-haspopup="dialog" aria-label="Enlarge · TS10 · MID SINGER"><img src="../../assets/stage/TS10Detail-b23d38c7a8.webp" alt="TS10 · MID SINGER"></button></div><dl><div><dt>Drive<small>0 … 10</small></dt><dd>Start low on the left knob. Increase until harder notes start to compress. Back off slightly if individual strings disappear inside a chord.</dd></div>
+<div><dt>Tone<small>0 … 10</small></dt><dd>The middle knob rounds off the pick edge as you turn it down. When raising it, check both the attack on high strings and definition in low chords.</dd></div>
+<div><dt>Level<small>0 … 10</small></dt><dd>The right knob sets output to the next device. Match the bypassed level first. Push slightly higher to hear when the amp itself begins to compress.</dd></div>
+<div><dt>Model<small>TS9 · TS10</small></dt><dd>Also available in Setup → Tube Screamer. Both models share the three knob values. Compare at identical positions before matching Level if needed.</dd></div>
+<div><dt>Bypass<small>Loop out · Buffered</small></dt><dd>Loop out removes the bypassed pedal. Buffered keeps its buffer connected. Compare the two with TS first and listen to how the fuzz reacts.</dd></div></dl>
+  <aside><a href="#pedals">07  ·  Follow the pedalboard</a><p>1985 Dallas starts at Drive 2.5, Tone 4 and Level 9.5. Leave Drive in place and lower only Level to hear the distinction.</p></aside>
+  <footer><span>v0.1.1 Beta</span><a href="#contents">Contents</a><span>10 <i></i> 32</span></footer>
+</section>
+<section id="power" class="page" aria-labelledby="power-title">
+  <div class="running"><a href="#cover" lang="en">Texan <em>Blue Hour</em></a><span lang="en">SETTINGS  /  PEDALS</span></div>
+  <h2 id="power-title">Three pedal supplies</h2>
+  <p class="intro">Open Settings → Pedals. Wiring and bypass are at the top. The lower section controls each pedal’s supply.</p>
+  <div class="flow"><span>Settings</span><i>›</i><span>Pedals</span><i>›</i><span>Battery power</span><i>›</i><span>Wah · Fuzz · TS</span></div><dl><div><dt>Battery power<small>9 V</small></dt><dd>Off feeds a regulated 9 V to wah, fuzz and TS. On gives each pedal its own cell. Change only the supply type for the first comparison.</dd></div>
+<div><dt>Resting voltage<small>6 … 9.6 V</small></dt><dd>This is open-circuit voltage. Change only the fuzz row and listen to a sustained note dying away. Double-click one slider to reset that cell to 9 V.</dd></div>
+<div><dt>Cell type<small>Alkaline · Carbon zinc</small></dt><dd>Chemistry applies to all three cells. At the same resting voltage the carbon-zinc model drops further under load.</dd></div>
+<div><dt>SUPPLY · LIVE DROP<small>V</small></dt><dd>SUPPLY shows the voltage delivered to the modeled circuit. LIVE DROP shows the loss from its resting value. Engage the pedal before reading it.</dd></div>
+<div><dt>Reset to 9 V<small>VOX V846 · Fuzz Face · TS</small></dt><dd>Restores all three resting values together. With battery operation enabled, loaded voltage can still fall below 9 V after the reset.</dd></div></dl>
+  <aside><a href="#fuzz">09  ·  Fuzz and transistor bias</a><p>A dash means no current reading. Check that audio is running and the pedal is in the signal path before adjusting its supply.</p></aside>
+  <footer><span>v0.1.1 Beta</span><a href="#contents">Contents</a><span>11 <i></i> 32</span></footer>
+</section>
+<section id="wah" class="page" aria-labelledby="wah-title">
+  <div class="running"><a href="#cover" lang="en">Texan <em>Blue Hour</em></a><span lang="en">PEDALS  /  VOX V846</span></div>
+  <h2 id="wah-title">Make the wah follow your pick</h2>
+  <p class="intro">Press Auto Wah on the board or Start Auto Wah in Setup → VOX V846. Play soft connected notes with one strong accent.</p>
+  <div class="flow"><span>Auto Wah</span><i>›</i><span>Threshold</span><i>›</i><span>Phrase hold</span></div><dl><div><dt>Threshold<small>2 … 8</small></dt><dd>Raise the threshold if the sweep restarts on every light note. Lower it if even a strong accent fails to open the wah.</dd></div>
+<div><dt>Phrase hold<small>60 … 500 ms</small></dt><dd>Sets how long it stays open. Increase it to bridge a legato phrase or shorten it to let the wah close between muted notes.</dd></div>
+<div><dt>Travel window<small>60 … 180 ms</small></dt><dd>Sets one smoothing stage. Three stages run in series. Read Full step above the controls for the complete travel time.</dd></div>
+<div><dt>Heel · Toe<small>15% → 85%</small></dt><dd>Start with the default travel. Raise Heel if the closed sound feels muffled. Lower Toe if the top end gets sharp on strong notes.</dd></div>
+<div><dt>Use MIDI<small>MIDI / manual</small></dt><dd>Leaving Auto keeps the effect engaged. Drag the treadle or adjust Host position. Turn off Wah on to bypass it entirely.</dd></div></dl>
+  <aside><a href="#pedals">07  ·  Follow the pedalboard</a><p>If Wah held appears, check Fuzz order before changing sensitivity. Choose Fuzz into wah to use both pedals.</p></aside>
+  <footer><span>v0.1.1 Beta</span><a href="#contents">Contents</a><span>12 <i></i> 32</span></footer>
+</section>
+<section id="midi" class="page" aria-labelledby="midi-title">
+  <div class="running"><a href="#cover" lang="en">Texan <em>Blue Hour</em></a><span lang="en">PEDALS  /  MIDI</span></div>
+  <h2 id="midi-title">Connect an expression pedal</h2>
+  <p class="intro">Route MIDI to the plug-in in your host. Open Pedals → Setup → VOX V846. Move only one controller while learning.</p>
+  <div class="flow"><span>Receive MIDI</span><i>›</i><span>Learn</span><i>›</i><span>Set heel</span><i>›</i><span>Set toe</span></div><dl><div><dt>01   Wah mode<small>MIDI / manual</small></dt><dd>Enable Wah on and Receive MIDI. Start at 7 bit. Select 14 bit only if the controller transmits paired high-resolution messages.</dd></div>
+<div><dt>02   Learn CC<small>Pedal CC · MIDI channel</small></dt><dd>Press Learn CC. Send at least three different values on one channel and CC. Confirm the number and channel in the Learned CC message.</dd></div>
+<div><dt>03   Set heel<small>≥ 0.1 s</small></dt><dd>Rest at the heel stop for at least 0.1 second. Press Set heel within five seconds of the last message. Start at the heel even on a controller with reversed output.</dd></div>
+<div><dt>04   Set toe<small>≤ 20 s</small></dt><dd>Within 20 seconds, move to the toe, settle and capture it the same way. A span below 25% of the full range is ignored. Repeat from the heel.</dd></div>
+<div><dt>05   Raw · Mapped<small>0 … 100%</small></dt><dd>Sweep slowly. Raw is the incoming value and Mapped is the calibrated result. Leave Reverse off when the direction already matches your foot.</dd></div></dl>
+  <aside><a href="#control">14  ·  Wah switching and response</a><p>CC11 controls guitar volume and CC64 controls Solo ride on all channels. Assign different CCs to the wah. CC121 resets both controls.</p></aside>
+  <footer><span>v0.1.1 Beta</span><a href="#contents">Contents</a><span>13 <i></i> 32</span></footer>
+</section>
+<section id="control" class="page" aria-labelledby="control-title">
+  <div class="running"><a href="#cover" lang="en">Texan <em>Blue Hour</em></a><span lang="en">PEDALS  /  CONTROL</span></div>
+  <h2 id="control-title">Wah switching and response</h2>
+  <p class="intro">Once the sweep works, choose how to switch the effect. Treadle shows the position currently used by the wah.</p>
+  <div class="flow"><span>Pedal CC</span><i>›</i><span>Switch CC</span><i>›</i><span>Treadle</span></div><dl><div><dt>Pedal CC · Switch CC<small>0 … 119</small></dt><dd>Choose distinct CCs. A 14-bit pedal uses a base number from 0 to 31 and a second number 32 higher. CC4 and CC36 form one pair.</dd></div>
+<div><dt>Toe switch<small>Momentary · Latch</small></dt><dd>Use Momentary for a switch that sends high only while pressed. Each press toggles the wah. Use Latch for a controller that sends its stored on or off state.</dd></div>
+<div><dt>Hold at toe<small>MIDI · 120 ms</small></dt><dd>Start below 90%, then hold at 99% or more for about 0.12 second. Return below 90% before the next toggle. This option needs MIDI treadle movement.</dd></div>
+<div><dt>Dead zone · Smoothing<small>0 … 5% · 0.25 … 5 ms</small></dt><dd>Increase Dead zone slightly if you cannot reach both stops. Increase Smoothing if the sweep sounds stepped between them.</dd></div>
+<div><dt>Gain · Impedance<small>800 Hz</small></dt><dd>Drag across the graph to inspect gain or input and output impedance. Double-click for 800 Hz. The display models the wah alone with a 100 Ω source and 500 kΩ load.</dd></div></dl>
+  <aside><a href="#midi">13  ·  Connect an expression pedal</a><p>If the pedal does not take over after host automation, sweep across the displayed position to pick it up.</p></aside>
+  <footer><span>v0.1.1 Beta</span><a href="#contents">Contents</a><span>14 <i></i> 32</span></footer>
+</section>
+<section id="amps" class="page" aria-labelledby="amps-title">
+  <div class="running"><a href="#cover" lang="en">Texan <em>Blue Hour</em></a><span lang="en">AMPS  /  DUAL STAGE</span></div>
+  <h2 id="amps-title">Blend the two amplifiers</h2>
+  <p class="intro">In Amps → Dual Stage, listen to the centre SSS and the Vibroverb on the left separately, then together. The rotating speaker is on the right.</p>
+  <div class="figures"><button class="frame" type="button" aria-haspopup="dialog" aria-label="Enlarge · Dual Stage · SSS / Vibro Bro / Vibe Tone"><img src="../../assets/stage/consoul-approved-stage.webp" alt="Dual Stage · SSS / Vibro Bro / Vibe Tone"></button></div><dl><div><dt>Power and close-up<small>Dual Stage</small></dt><dd>Click an amp once to switch power or twice to open it. The SSS and Vibroverb tabs take you straight to each panel. In close-up the pilot light also switches power.</dd></div>
+<div><dt>SSS · Vibroverb<small>01 · 02</small></dt><dd>Switch off the rotor and enable both amps. Move Blend between its endpoints, adjusting the two level controls until the same riff sounds equally loud.</dd></div>
+<div><dt>Blend<small>SSS → Vibroverb</small></dt><dd>Return to centre. Listen for definition on low notes and the trail after short chords. Moving right favours the rotating path along with the fixed Vibroverb.</dd></div>
+<div><dt>Ø 180°<small>SSS</small></dt><dd>If bass thins only when both amps play together, try reversing SSS polarity. The button shares its setting with the polarity switch on channel 1.</dd></div>
+<div><dt>Width<small>0 … 200%</small></dt><dd>Changes final stereo width. At 100% the original spread is preserved. At 0% the output is mono. Use Rotor width in Studio for just the rotating speaker.</dd></div></dl>
+  <aside><a href="#vibratone">20  ·  Blend the rotating speaker</a><p>Blend balances the two amplifiers. Vibratone balances the fixed and rotating speakers driven by the Vibroverb.</p></aside>
+  <footer><span>v0.1.1 Beta</span><a href="#contents">Contents</a><span>15 <i></i> 32</span></footer>
+</section>
+<section id="sss" class="page" aria-labelledby="sss-title">
+  <div class="running"><a href="#cover" lang="en">Texan <em>Blue Hour</em></a><span lang="en">AMPS  /  KING TONE CONSOUL</span></div>
+  <h2 id="sss-title">SSS input and output</h2>
+  <p class="intro">Open Amps → SSS. Move Blend fully left to isolate it. Work from the input jacks towards LEVEL at the right.</p>
+  <div class="figures"><button class="frame" type="button" aria-haspopup="dialog" aria-label="Enlarge · King Tone Consoul"><img src="../../assets/stage/consoul-approved-head.webp" alt="King Tone Consoul"></button></div><dl><div><dt>FET · NORM<small>Input jacks</small></dt><dd>Start with the lower NORM input. The upper FET input adds a gain stage ahead of the preamp. Play the same chord and match playback level with the SSS fader.</dd></div>
+<div><dt>VOLUME<small>0 … 10</small></dt><dd>Controls how hard the first stage drives the next. Raise it until accented notes start to thicken. Zero silences the SSS path.</dd></div>
+<div><dt>SEND · RETURN<small>0 … 10</small></dt><dd>Engage the spring. SEND sets tank drive, RETURN blends the tail back in. Use the reverb switch for a dry comparison without losing either knob setting.</dd></div>
+<div><dt>LEVEL<small>0 … 10</small></dt><dd>Sets the level after dry signal and spring return meet. Keep the preamp sound you found with VOLUME while adjusting drive to the output stage.</dd></div>
+<div><dt>ACCENT<small>LEVEL</small></dt><dd>Toggle it at a fixed LEVEL setting. A lower setting makes the change in attack and upper harmonics easier to hear on the top strings.</dd></div></dl>
+  <aside><a href="#tone">17  ·  Shape the SSS filters</a><p>To keep the amp sound intact and lower it in the mix, use SSS under Amps or console fader 1.</p></aside>
+  <footer><span>v0.1.1 Beta</span><a href="#contents">Contents</a><span>16 <i></i> 32</span></footer>
+</section>
+<section id="tone" class="page" aria-labelledby="tone-title">
+  <div class="running"><a href="#cover" lang="en">Texan <em>Blue Hour</em></a><span lang="en">AMPS  /  SSS FILTERS</span></div>
+  <h2 id="tone-title">Shape the SSS filters</h2>
+  <p class="intro">Set a starting voice with the red switches and tone controls. Compare HIGH and LOW one click at a time.</p>
+  <div class="flow"><span>HIGH × 7</span><i>›</i><span>LOW × 7</span><i>›</i><span>IR &amp; Studio</span></div><dl><div><dt>BRIGHT · DEEP<small>On · Off</small></dt><dd>Try BRIGHT with VOLUME rolled back and listen to the pick edge. If the wound strings feel light, engage DEEP and revisit BASS.</dd></div>
+<div><dt>ROCK · JAZZ<small>Tone circuit</small></dt><dd>Select a voice first. It changes how the tone controls respond. Set pick attack with TREBLE, body with MIDDLE and low-string weight with BASS.</dd></div>
+<div><dt>HIGH · LOW<small>7 steps each</small></dt><dd>Keep IR &amp; Studio open. Leave one filter fixed while stepping through the other, then reverse the exercise with the same phrase.</dd></div>
+<div><dt>Filter topology<small>Rev 7 7x7 · Legacy Ordered</small></dt><dd>Select the filter connection in the drawer. Rev 7 7x7 lets you compare Rev 7 Direct with 300mH + 100k. Legacy Ordered disables that second selector.</dd></div>
+<div><dt>EQ<small>dB REL. TO 1 kHz</small></dt><dd>The plot is preamp response relative to 1 kHz. Follow it as you move the panel controls. The cabinet, microphone and console EQ are outside this graph.</dd></div></dl>
+  <aside><a href="#cab">21  ·  Change a cabinet IR</a><p>Hold both filter positions fixed and switch between a built-in and an external IR to hear the cabinet’s contribution.</p></aside>
+  <footer><span>v0.1.1 Beta</span><a href="#contents">Contents</a><span>17 <i></i> 32</span></footer>
+</section>
+<section id="vv" class="page" aria-labelledby="vv-title">
+  <div class="running"><a href="#cover" lang="en">Texan <em>Blue Hour</em></a><span lang="en">AMPS  /  VIBROVERB</span></div>
+  <h2 id="vv-title">Two Vibroverb channels</h2>
+  <p class="intro">Open Amps → Vibroverb and switch off Diaz Mod at the far right. Move Blend right and switch off Vibratone to hear the fixed speaker.</p>
+  <div class="figures"><button class="frame" type="button" aria-haspopup="dialog" aria-label="Enlarge · Vibro Bro · Vibroverb"><img src="../../assets/stage/Vibroverb-94c4980f82.webp" alt="Vibro Bro · Vibroverb"></button></div><dl><div><dt>Normal<small>Bright · Volume · Treble · Bass</small></dt><dd>Select the left input. It has its own volume and tone controls and skips the spring and tremolo. Start here to hear where a muted chord stops.</dd></div>
+<div><dt>Vibrato<small>Bright · Volume · Treble · Bass</small></dt><dd>Select the other bank. Set Reverb and Intensity to zero first. Match the Normal channel’s volume before introducing each effect separately.</dd></div>
+<div><dt>Bright<small>Per channel</small></dt><dd>Each channel has its own switch. Lower the active Volume slightly and compare Bright on and off. The other bank keeps its settings.</dd></div>
+<div><dt>Treble · Bass<small>0 … 10</small></dt><dd>Set the low-string weight with Bass, then adjust the pick edge with Treble. Revisit Bass after a large treble change because the two controls interact.</dd></div>
+<div><dt>Diaz Mod<small>Vibrato locked</small></dt><dd>Engaging the mod locks the Vibrato channel and disconnects the Normal input stage and tremolo. Return to Stock to use the saved channel and tremolo settings.</dd></div></dl>
+  <aside><a href="#tremolo">19  ·  Spring and tremolo</a><p>The channel is called Vibrato. Its Speed and Intensity controls produce tremolo, a rhythmic change in volume.</p></aside>
+  <footer><span>v0.1.1 Beta</span><a href="#contents">Contents</a><span>18 <i></i> 32</span></footer>
+</section>
+<section id="tremolo" class="page" aria-labelledby="tremolo-title">
+  <div class="running"><a href="#cover" lang="en">Texan <em>Blue Hour</em></a><span lang="en">AMPS  /  VIBROVERB</span></div>
+  <h2 id="tremolo-title">Spring and tremolo</h2>
+  <p class="intro">Sustain a note on the stock Vibrato channel. Set the tremolo pulse first, then play short chords to hear the spring decay.</p>
+  <div class="flow"><span>Vibrato</span><i>›</i><span>Speed</span><i>›</i><span>Intensity</span></div><dl><div><dt>Reverb<small>0 … 10</small></dt><dd>Raise it from zero until a tail appears just after you mute the strings. Back off if the next attack blurs. On Normal the spring stays silent.</dd></div>
+<div><dt>Intensity<small>0 … 10</small></dt><dd>Controls modulation depth. At zero there is no pulse. Turn it up temporarily to hear the beat while setting speed, then ease it back during the phrase.</dd></div>
+<div><dt>Speed<small>0 · 5 · 10</small></dt><dd>At maximum depth, knob positions 0, 5 and 10 give roughly 3.1, 7.5 and 11 Hz. Lower Speed to slow the pulse. Lower Intensity to stop it.</dd></div>
+<div><dt>Diaz Mod<small>Stock · Diaz</small></dt><dd>Diaz disconnects the tremolo even if Speed and Intensity still show their settings. The spring remains available on the Vibrato channel.</dd></div>
+<div><dt>Compare the motion<small>Vibratone · Fast</small></dt><dd>Turn tremolo down and engage the rotating speaker. Press Fast. Listen for the gradual acceleration and changes in placement and colour as well as level.</dd></div></dl>
+  <aside><a href="#space">23  ·  Separate three kinds of reverb</a><p>If the tail persists with spring off, lower Room Reverb in IR &amp; Studio, then Plate return in the FX rack.</p></aside>
+  <footer><span>v0.1.1 Beta</span><a href="#contents">Contents</a><span>19 <i></i> 32</span></footer>
+</section>
+<section id="vibratone" class="page" aria-labelledby="vibratone-title">
+  <div class="running"><a href="#cover" lang="en">Texan <em>Blue Hour</em></a><span lang="en">AMPS  /  VIBRATONE</span></div>
+  <h2 id="vibratone-title">Blend the rotating speaker</h2>
+  <p class="intro">Turn on the Vibroverb and find Vibratone in Settings → Studio. SSS continues on its own path.</p>
+  <div class="flow"><span>Vibroverb</span><i>›</i><span>Fixed 15″ + Rotary 10″</span><i>›</i><span>Fast</span></div><dl><div><dt>Off · Dedicated<small>15″ · 10″</small></dt><dd>Off uses the fixed 15-inch speaker. Dedicated uses only the rotating 10-inch speaker. The fixed cabinet and its room are silent in Dedicated.</dd></div>
+<div><dt>Fender<small>15″ + 10″</small></dt><dd>A crossover feeds both speakers. Click the rotating cabinet on stage or its left footswitch on the board to switch it off. Switching back on selects Fender.</dd></div>
+<div><dt>Vibratone · Mix<small>0% · 50% · 100%</small></dt><dd>Moving the lower Amps slider enables Vibroverb and selects Fender. Left gives fixed only, right rotating only. Centre preserves each path’s existing gain.</dd></div>
+<div><dt>Fast<small>40 → 340 rpm</small></dt><dd>Press the right switch of the pair. The lamp shows the target speed. Allow about six seconds to accelerate and seven to slow down in the model. Hold the chord.</dd></div>
+<div><dt>Rotor width · Mic spacing<small>0 … 200% · 0.56 … 3 m</small></dt><dd>Set the stereo spread of the rotating path and distance between the virtual microphones. Start at 100% and 0.76 m, then change one at a time.</dd></div></dl>
+  <aside><a href="#console">24  ·  Balance three speaker paths</a><p>Lower fader 03 to reduce only the rotating path. Moving Blend left also lowers the fixed Vibroverb speaker.</p></aside>
+  <footer><span>v0.1.1 Beta</span><a href="#contents">Contents</a><span>20 <i></i> 32</span></footer>
+</section>
+<section id="cab" class="page" aria-labelledby="cab-title">
+  <div class="running"><a href="#cover" lang="en">Texan <em>Blue Hour</em></a><span lang="en">IR &amp; STUDIO  /  CABINET</span></div>
+  <h2 id="cab-title">Change a cabinet IR</h2>
+  <p class="intro">Open an amplifier and choose IR &amp; Studio at bottom right. A cabinet impulse response captures the filtering of a speaker and microphone.</p>
+  <div class="flow"><span>IR &amp; Studio</span><i>›</i><span>Load WAV IR</span><i>›</i><span>[ACTIVE]</span><i>›</i><span>Restore Built-in</span></div><dl><div><dt>Load WAV IR<small>SSS · Vibroverb</small></dt><dd>Check which amp is open, then select one WAV. The two amps accept different files. Look for the file name and [ACTIVE] in the open drawer.</dd></div>
+<div><dt>WAV<small>8 … 384 kHz</small></dt><dd>Use mono or stereo WAV, 16-, 24- or 32-bit PCM or 32-bit float. Up to the first two seconds are used, adapted to the session sample rate.</dd></div>
+<div><dt>SR · Length<small>Hz · ms · smp</small></dt><dd>An arrow in SR shows conversion from file rate to processing rate. Length is the duration of the response. Read the separate IR Latency field for delay.</dd></div>
+<div><dt>Bypass Cabinet IR<small>[BYPASSED]</small></dt><dd>Bypasses this amp’s cabinet filter. Global IR Bypass affects both slots. Check for duplicate filtering when another cabinet processor follows the rig.</dd></div>
+<div><dt>Restore Built-in<small>Built-in IR</small></dt><dd>Reloads the built-in response for the open amp. The original WAV remains on disk. [VIBRATONE ONLY] means you are listening to the rotating path alone.</dd></div><div><dt>v0.1.1<small>Built-in 1 / 2</small></dt><dd>SSS defaults to Built-in 1 and Vibroverb to Built-in 2. Sessions saved with v0.1.0 defaults also open with the new sounds. Keep the previous version and a session copy for the earlier tone.</dd></div></dl>
+  <aside><a href="#speaker">22  ·  Power stage and speaker drive</a><p>Keep the WAV with the session. If the file is missing, the rig falls back to its built-in IR. Reload the WAV and save the session.</p></aside>
+  <footer><span>v0.1.1 Beta</span><a href="#contents">Contents</a><span>21 <i></i> 32</span></footer>
+</section>
+<section id="speaker" class="page" aria-labelledby="speaker-title">
+  <div class="running"><a href="#cover" lang="en">Texan <em>Blue Hour</em></a><span lang="en">IR &amp; STUDIO  /  LOAD</span></div>
+  <h2 id="speaker-title">Power stage and speaker drive</h2>
+  <p class="intro">Switch the amps on in Dual Stage. Open each amp and select its power stage in IR &amp; Studio.</p>
+  <div class="flow"><span>M7 Coupled / Power Amp</span><i>›</i><span>Reactive Load</span><i>›</i><span>Speaker Drive</span></div><dl><div><dt>M7 Coupled<small>SSS · Baseline</small></dt><dd>Changes how the SSS output stage interacts with its load. Compare M7 Coupled and Baseline with VOLUME and LEVEL fixed. Turn monitoring down before switching.</dd></div>
+<div><dt>Power Amp<small>Vibroverb · Preamp Only</small></dt><dd>Power Amp includes the output stage. Preamp Only uses the preamp output, so signal can still pass when the power stage is out of circuit.</dd></div>
+<div><dt>Reactive Load<small>Both amps</small></dt><dd>Engages the frequency-dependent speaker load. Check this switch first when Speaker Drive appears dimmed.</dd></div>
+<div><dt>Speaker Drive<small>0 … 100%</small></dt><dd>Scales the effects of the speaker motor and voice coil. Compare short muted low notes and a held chord at matched listening levels.</dd></div>
+<div><dt>Availability<small>M7 Coupled · Power Amp</small></dt><dd>SSS needs both Reactive Load and M7 Coupled. For the fixed Vibroverb use Reactive Load with Power Amp. The rotating path can also enable drive with the load active.</dd></div></dl>
+  <aside><a href="#space">23  ·  Separate three kinds of reverb</a><p>Use the channel fader to compensate for level changes. Lowering Speaker Drive also changes the speaker’s response.</p></aside>
+  <footer><span>v0.1.1 Beta</span><a href="#contents">Contents</a><span>22 <i></i> 32</span></footer>
+</section>
+<section id="space" class="page" aria-labelledby="space-title">
+  <div class="running"><a href="#cover" lang="en">Texan <em>Blue Hour</em></a><span lang="en">IR &amp; STUDIO  /  ROOM</span></div>
+  <h2 id="space-title">Separate three kinds of reverb</h2>
+  <p class="intro">Mute the strings abruptly and listen to what continues. Bring in one source at a time to identify spring, room and plate.</p>
+  <div class="flow"><span>Spring</span><i>›</i><span>Room Reverb</span><i>›</i><span>Plate</span></div><dl><div><dt>SSS<small>SEND · RETURN</small></dt><dd>Enable the spring, raise SEND gradually and set the amount with RETURN. If hard notes excite the spring too much, reduce SEND and compensate with RETURN.</dd></div>
+<div><dt>Vibroverb<small>Reverb</small></dt><dd>On Vibrato one knob adds spring reverb. Normal skips that path. Turn the room and plate down to hear the spring on its own.</dd></div>
+<div><dt>Room Reverb<small>0 … 100%</small></dt><dd>Adds space after each fixed cabinet. Set each amp independently. Dedicated disables the fixed Vibroverb room while only its rotating speaker plays.</dd></div>
+<div><dt>Size<small>Live Room · Wide Hall</small></dt><dd>Live Room sets size to 0%, Wide Hall to 100%. Intermediate settings display Custom Room. Set the tail with Size and blend it with Room Reverb.</dd></div>
+<div><dt>Plate<small>Console → FX Rack</small></dt><dd>Each channel feeds a shared return. Raise Plate on both amp channels in small steps to give them a common tail.</dd></div></dl>
+  <aside><a href="#plate">30  ·  Plate level and decay</a><p>Repeat short eighth-note chords. If the tail covers the following attack, try shortening the decay before reducing its level.</p></aside>
+  <footer><span>v0.1.1 Beta</span><a href="#contents">Contents</a><span>23 <i></i> 32</span></footer>
+</section>
+<section id="console" class="page" aria-labelledby="console-title">
+  <div class="running"><a href="#cover" lang="en">Texan <em>Blue Hour</em></a><span lang="en">CONSOLE  /  CHANNELS</span></div>
+  <h2 id="console-title">Balance three speaker paths</h2>
+  <p class="intro">From top to bottom the rows carry SSS, fixed Vibroverb and rotating Vibratone. Select a row by clicking one of its knobs or its fader.</p>
+  <div class="flow"><span>01  SSS   /   02  Vibroverb   /   03  Vibratone</span><i>›</i><span>MASTER</span></div><dl><div><dt>FADER · PAN<small>−90 … +10 dB</small></dt><dd>Drag the fader horizontally. The −90 dB stop silences the main path. Set placement with PAN. The lower display identifies the selected channel and fader setting.</dd></div>
+<div><dt>CUT · SOLO · PFL<small>Monitor</small></dt><dd>CUT mutes a row. SOLO leaves the soloed rows. PFL replaces the main mix with the selected pre-fader feed. Cancel PFL after checking a source.</dd></div>
+<div><dt>1 + 2 + 3<small>Link with care</small></dt><dd>Enabling the link immediately copies linked settings, including EQ and fader, from the selected row to the other two. Further moves follow together. Unlinking keeps the copies.</dd></div>
+<div><dt>SSL E · 1073<small>Per channel</small></dt><dd>The left button switches between SSL E and a 1073 + LA-2A chain. Select SSL E to work with its EQ curve or Learn 2 dB.</dd></div>
+<div><dt>LINE · MIC GAIN<small>±20 dB · 20 … 70 dB</small></dt><dd>Start with LINE on SSL E. MIC activates MIC GAIN and PAD attenuates the mic input by 20 dB. Lower monitor volume before changing paths.</dd></div><div><dt>1073 + LA-2A<small>GR</small></dt><dd>Isolate one channel and switch to 1073. Repeat a phrase, set compression with PEAK REDUCTION and match the previous loudness with GAIN. Switch back to SSL E before using Learn.</dd></div></dl>
+  <aside><a href="#meters">28  ·  Read the meters</a><p>Unlink before editing one speaker. If a link has already copied settings, refer to the saved session to recover your earlier balance.</p></aside>
+  <footer><span>v0.1.1 Beta</span><a href="#contents">Contents</a><span>24 <i></i> 32</span></footer>
+</section>
+<section id="eq" class="page" aria-labelledby="eq-title">
+  <div class="running"><a href="#cover" lang="en">Texan <em>Blue Hour</em></a><span lang="en">CONSOLE  /  SSL E</span></div>
+  <h2 id="eq-title">Filters and four-band EQ</h2>
+  <p class="intro">Select an SSL E channel and engage EQ IN. Open EQ curve below. Move one band at a time and watch the response on the main signal path.</p>
+  <div class="flow"><span>HPF · LPF</span><i>›</i><span>LF · LMF · HMF · HF</span><i>›</i><span>EQ curve</span></div><dl><div><dt>HP · LP<small>16 … 350 Hz · 3 … 22 kHz</small></dt><dd>HP trims lows and LP trims highs. Zero takes each filter out. Raise HP until the wound strings start to lose body, then back it off a little.</dd></div>
+<div><dt>LF · HF<small>40 … 450 Hz · 1.5 … 20 kHz</small></dt><dd>Use the upper gain knob with the frequency knob below. With BELL out the band shelves the low or high end. Engage BELL to work around a centre frequency.</dd></div>
+<div><dt>LMF · HMF<small>160 Hz … 2.2 kHz · 600 Hz … 10 kHz</small></dt><dd>Try LMF for low-mid build-up and HMF for the pick edge. Boost gently, sweep for the offending note, then cut only as much as needed.</dd></div>
+<div><dt>Q · Gain<small>0.5 … 4.5 · ±18 dB</small></dt><dd>Increase Q to narrow either mid band. All four bands give no boost or cut at 0 dB. Toggle EQ IN for a level-matched comparison.</dd></div>
+<div><dt>PRE · POST · S/C<small>Filters · EQ</small></dt><dd>Choose placement independently for filters and EQ. PRE runs before dynamics and POST after. S/C routes to the detector, outside the main EQ plot.</dd></div></dl>
+  <aside><a href="#dyn">26  ·  Shape attack and decay</a><p>If bass notes pull down the whole sound, try HP in S/C. You can change the detector response while retaining the bass in the main path.</p></aside>
+  <footer><span>v0.1.1 Beta</span><a href="#contents">Contents</a><span>25 <i></i> 32</span></footer>
+</section>
+<section id="dyn" class="page" aria-labelledby="dyn-title">
+  <div class="running"><a href="#cover" lang="en">Texan <em>Blue Hour</em></a><span lang="en">CONSOLE  /  DYNAMICS</span></div>
+  <h2 id="dyn-title">Shape attack and decay</h2>
+  <p class="intro">In SSL E DYNAMICS the upper row is the compressor and the lower row controls expansion and gating. Engage DYN and start with RANGE at zero.</p>
+  <div class="flow"><span>THRESH</span><i>›</i><span>RATIO</span><i>›</i><span>FAST</span><i>›</i><span>RELEASE</span></div><dl><div><dt>THRESH · RATIO<small>−20 … +10 dB · 1:1 … 20:1</small></dt><dd>Lower the upper threshold to catch quieter notes. Ratio determines how firmly peaks above it are reduced. Start at 2:1 and watch COMP.</dd></div>
+<div><dt>FAST · RELEASE<small>0.1 … 4 s</small></dt><dd>Engage the left FAST to catch sharp attacks. Shorten RELEASE if the previous chord holds down the next. Lengthen it if the level pumps.</dd></div>
+<div><dt>AUTO<small>Makeup</small></dt><dd>Applies makeup gain. COMP measures reduction before makeup. A louder result can still be compressed.</dd></div>
+<div><dt>GATE · RANGE<small>0 … 40 dB</small></dt><dd>With GATE out, the gentler expander operates. Set the closing point with the lower THRESH and maximum reduction with RANGE. Reduce both if notes disappear too early.</dd></div>
+<div><dt>S/C<small>SC Listen</small></dt><dd>Monitor what drives the detector. Compression and gating are bypassed while listening. Switch it off to check the processed sound and COMP again.</dd></div></dl>
+  <aside><a href="#learn">27  ·  Learn from a loud phrase</a><p>The gate has its own FAST and RELEASE. When reducing hiss after a fuzz, check that soft notes still decay naturally.</p></aside>
+  <footer><span>v0.1.1 Beta</span><a href="#contents">Contents</a><span>26 <i></i> 32</span></footer>
+</section>
+<section id="learn" class="page" aria-labelledby="learn-title">
+  <div class="running"><a href="#cover" lang="en">Texan <em>Blue Hour</em></a><span lang="en">CONSOLE  /  LEARN</span></div>
+  <h2 id="learn-title">Learn from a loud phrase</h2>
+  <p class="intro">Learn 2 dB uses the highest detector reading to aim for about 2 dB of compression. Dial in the playing sound first.</p>
+  <div class="flow"><span>SSL E</span><i>›</i><span>SC Listen OFF</span><i>›</i><span>Learn 2 dB</span><i>›</i><span>COMP</span></div><dl><div><dt>01   Choose a row<small>SSL E</small></dt><dd>Unlink 1 + 2 + 3 and touch a control on your row. Choose SSL E and turn SC Listen off. Check that this speaker is actually producing signal.</dd></div>
+<div><dt>02   Learn 2 dB<small>5 s</small></dt><dd>Press the button and play the loudest phrase in the song. Watch the countdown by Play loudest part. Press Apply to finish early once the phrase is captured.</dd></div>
+<div><dt>03   Check the result<small>RATIO · THRESH</small></dt><dd>On success DYN turns on and the threshold changes. The ratio may also move if needed. Read the resulting ratio and threshold in the lower display.</dd></div>
+<div><dt>04   Play it again<small>Meter Detail → COMP</small></dt><dd>Repeat the phrase and check gain reduction. A harder hit or a different attack can exceed 2 dB. You can fine-tune the controls afterwards.</dd></div>
+<div><dt>No change<small>No signal · Out of range</small></dt><dd>Silence or an unreachable target leaves the previous settings intact. Check the row, incoming level and phrase before repeating.</dd></div></dl>
+  <aside><a href="#meters">28  ·  Read the meters</a><p>Linked learning uses the highest detector reading across the three rows. All three need SSL E with SC Listen off.</p></aside>
+  <footer><span>v0.1.1 Beta</span><a href="#contents">Contents</a><span>27 <i></i> 32</span></footer>
+</section>
+<section id="meters" class="page" aria-labelledby="meters-title">
+  <div class="running"><a href="#cover" lang="en">Texan <em>Blue Hour</em></a><span lang="en">CONSOLE  /  METER DETAIL</span></div>
+  <h2 id="meters-title">Read the meters</h2>
+  <p class="intro">In the normal Console view, needles show compression and lamp rows show RMS with a brighter dot for the peak. Open Meter Detail for a side-by-side comparison.</p>
+  <div class="flow"><span>Meter Detail</span><i>›</i><span>RMS · PEAK</span><i>›</i><span>COMP · GATE · EXP</span></div><dl><div><dt>FADER<small>dB</small></dt><dd>The fader’s gain setting stays visible in silence. At 0 dB this stage passes the signal at unity gain.</dd></div>
+<div><dt>RMS<small>300 ms · dBFS</small></dt><dd>A smoothed level after fader, pan, CUT and SOLO. Play sustained chords to compare the two amplifiers’ average levels.</dd></div>
+<div><dt>PEAK<small>dBFS</small></dt><dd>Shows the largest instant in the signal, using the higher absolute value of left or right. A short attack can register a high peak despite a modest RMS reading.</dd></div>
+<div><dt>COMP · GATE · EXP<small>dB</small></dt><dd>These are amounts removed. COMP is compression before makeup. GATE or EXP shows the separate reduction below threshold. Zero indicates no reduction at that stage.</dd></div>
+<div><dt>OUT !<small>0 dBFS</small></dt><dd>Channel meters precede FX returns. If OUT ! lights up while each row still has headroom, check the returns and the combined mix, then lower MASTER.</dd></div></dl>
+  <aside><a href="#fx">29  ·  Bring in chorus for a solo</a><p>PFL sends a pre-fader signal to the output while the channel meters stay post-fader. Cancel PFL if the sound and readings disagree.</p></aside>
+  <footer><span>v0.1.1 Beta</span><a href="#contents">Contents</a><span>28 <i></i> 32</span></footer>
+</section>
+<section id="fx" class="page" aria-labelledby="fx-title">
+  <div class="running"><a href="#cover" lang="en">Texan <em>Blue Hour</em></a><span lang="en">CONSOLE  /  DIMENSION D</span></div>
+  <h2 id="fx-title">Bring in chorus for a solo</h2>
+  <p class="intro">Raise DIM D on a channel and click FX Rack at the right. You need both a send from the channel and a return from the rack.</p>
+  <div class="figures"><button class="frame" type="button" aria-haspopup="dialog" aria-label="Enlarge · DIMENSION T · DIM-103"><img src="../../assets/stage/DeskChorus-2d9f66bf4e.webp" alt="DIMENSION T · DIM-103"></button></div><dl><div><dt>POWER · BYPASS<small>DIMENSION MODE</small></dt><dd>Switch on POWER, disengage BYPASS and choose a mode from 1 to 4. OFF silences the chorus return. Loop a phrase and compare modes.</dd></div>
+<div><dt>DIMENSION<small>Return · 0 … 200%</small></dt><dd>The lower left grey knob sets normal chorus level. It shares the Return setting in Settings → Studio. Set it to zero for chorus on solos only.</dd></div>
+<div><dt>RIDE LEVEL<small>0 … 200%</small></dt><dd>The second grey knob sets an alternate return while RIDE is held. It replaces the normal level, so it can also be lower.</dd></div>
+<div><dt>RIDE · Solo ride<small>CC64</small></dt><dd>Hold during a long note and release on the next chord. CC64 values of 64 or higher engage ride. Lower values release it. Returning to Mixer releases the on-screen hold.</dd></div>
+<div><dt>MONO<small>Dimension D</small></dt><dd>Feeds the right input to both chorus paths. To check the entire mix in mono, use Width at 0% under Amps.</dd></div></dl>
+  <aside><a href="#plate">30  ·  Plate level and decay</a><p>1984 Studio Solo supplies the sends and mode 2. If the spread is hard to hear, check RIDE LEVEL and bypass.</p></aside>
+  <footer><span>v0.1.1 Beta</span><a href="#contents">Contents</a><span>29 <i></i> 32</span></footer>
+</section>
+<section id="plate" class="page" aria-labelledby="plate-title">
+  <div class="running"><a href="#cover" lang="en">Texan <em>Blue Hour</em></a><span lang="en">CONSOLE  /  PLATE</span></div>
+  <h2 id="plate-title">Plate level and decay</h2>
+  <p class="intro">Use Mixer at the left to raise a PLATE send. Return to FX Rack and find the two red knobs on the right.</p>
+  <div class="flow"><span>PLATE send</span><i>›</i><span>FX Rack</span><i>›</i><span>RETURN · DECAY</span></div><dl><div><dt>PLATE<small>Channel send</small></dt><dd>Sets how much of each channel reaches the plate. To feed only the fixed speakers, send from rows 1 and 2 and lower the send on 3.</dd></div>
+<div><dt>PRE · SML<small>SMALL · S CUT</small></dt><dd>With both off, the send follows the main fader. SML uses SMALL and S CUT instead. PRE takes priority and taps ahead of both faders. The chorus send works the same way.</dd></div>
+<div><dt>RETURN<small>Plate return · 0 … 200%</small></dt><dd>The first red knob sets the shared wet level. To reduce reverb on one speaker only, lower its send on the mixer instead.</dd></div>
+<div><dt>DECAY<small>Plate decay · 1 … 5 s</small></dt><dd>The right red knob controls tail length. Start at two seconds. Shorten it until the next chord comes through clearly, then fine-tune RETURN.</dd></div>
+<div><dt>FX RETURNS<small>dBFS PK</small></dt><dd>The top corners show peak levels after return gain. For a persistent −∞ check CUT, SOLO, send and return. PFL can replace the mix even when the meters move.</dd></div></dl>
+  <aside><a href="#space">23  ·  Separate three kinds of reverb</a><p>Play a clipped chord and set only RETURN to zero. Any remaining tail may be the amp spring or post-cabinet room.</p></aside>
+  <footer><span>v0.1.1 Beta</span><a href="#contents">Contents</a><span>30 <i></i> 32</span></footer>
+</section>
+<section id="find" class="page" aria-labelledby="find-title">
+  <div class="running"><a href="#cover" lang="en">Texan <em>Blue Hour</em></a><span lang="en">REFERENCE  /  QUICK FIND</span></div>
+  <h2 id="find-title">Find the right control</h2>
+  <p class="intro">Choose a symptom to jump to the relevant page. Change one thing at a time and compare with your original performance.</p>
+
+  <div class="symptoms"><a href="#levels"><small>04</small><b>The tone is right but too loud</b><span>Turn down MASTER to keep the drive.</span></a>
+<a href="#guitar"><small>08</small><b>I want cleaner notes with fuzz on</b><span>Roll guitar Volume down from 10 to 8.</span></a>
+<a href="#pedals"><small>07</small><b>Wah stops when I engage fuzz</b><span>Check Wah held and Fuzz order.</span></a>
+<a href="#midi"><small>13</small><b>The pedal misses its endpoints</b><span>Repeat Set heel and Set toe.</span></a>
+<a href="#amps"><small>15</small><b>Bass drops when I blend both amps</b><span>Compare SSS polarity with Ø 180°.</span></a>
+<a href="#tremolo"><small>19</small><b>I cannot hear tremolo</b><span>Check Stock, Vibrato and Intensity.</span></a>
+<a href="#vibratone"><small>20</small><b>The fixed speaker has gone quiet</b><span>Choose Fender with Mix at 50%.</span></a>
+<a href="#dyn"><small>26</small><b>Soft notes cut off abruptly</b><span>Lower gate RANGE and THRESH.</span></a>
+<a href="#learn"><small>27</small><b>I need a compressor starting point</b><span>Play your loudest passage into Learn 2 dB.</span></a>
+<a href="#fx"><small>29</small><b>I want a wider sound just for solos</b><span>Set Return to zero and hold RIDE.</span></a>
+<a href="#space"><small>23</small><b>The tail lasts too long after muting</b><span>Isolate spring, room and plate in turn.</span></a></div>
+  <aside><a href="#help">32  ·  Silence, clipping and clicks</a><p>For silence, distortion or dropouts, trace the signal from IN on the next page.</p></aside>
+  <footer><span>v0.1.1 Beta</span><a href="#contents">Contents</a><span>31 <i></i> 32</span></footer>
+</section>
+<section id="help" class="page" aria-labelledby="help-title">
+  <div class="running"><a href="#cover" lang="en">Texan <em>Blue Hour</em></a><span lang="en">REFERENCE  /  AUDIO</span></div>
+  <h2 id="help-title">Silence, clipping and clicks</h2>
+  <p class="intro">IN → Pedals → Amps → Console → MASTER → OUT</p>
+
+  <dl><div><dt>No input<small>Audio / MIDI</small></dt><dd>Check the cable and instrument input. Enable the correct track input and monitoring in the DAW. In the standalone app check devices and Mute Audio Input in Settings → Audio / MIDI.</dd></div>
+<div><dt>IN moves, OUT is silent<small>Dual Stage</small></dt><dd>Check guitar volume and amp power. Centre Blend, clear PFL, CUT and SOLO, then raise faders and MASTER cautiously. If CC11 left volume at zero, send CC121 to release MIDI control.</dd></div>
+<div><dt>Doubled guitar<small>Monitoring</small></dt><dd>Check whether you are monitoring both the interface and the track. Disable direct monitoring and listen through one processed track.</dd></div>
+<div><dt>Unexpected distortion<small>IN ! · TRIM ! · OUT !</small></dt><dd>For IN !, lower interface gain. A clipped recording needs a new take. For TRIM !, lower INPUT TRIM. For OUT !, lower MASTER.</dd></div>
+<div><dt>Clicks and dropouts<small>Host Buffer</small></dt><dd>Raise the DAW buffer by one step, or change device settings in standalone. A larger buffer adds playing latency. Reported DSP excludes interface and host latency.</dd></div>
+<div><dt>A session sounds different<small>IR &amp; Studio</small></dt><dd>Inspect both amps for missing WAV warnings and bypass flags. If a built-in response replaced your file, select the original WAV again and save the session.</dd></div><div><dt>Windows x64<small>128 / 256</small></dt><dd>Start at 128 or 256 samples. Repeat the same phrase at the next buffer size and check both dropouts and playing delay.</dd></div></dl>
+  <aside><a href="#start">03  ·  Your first sound</a><p>Once the rig plays correctly, save a new session copy as a reference for later comparisons.</p></aside>
+  <footer><span>v0.1.1 Beta</span><a href="#contents">Contents</a><span>32 <i></i> 32</span></footer>
+</section>
+</main>
+<div class="end"><a data-back href="../../stage.html?lang=en#top">Overview</a><a href="#cover">Cover</a><a href="#contents">Contents</a></div>
+<dialog aria-labelledby="caption">
+  <div class="bar"><b id="caption"></b><button id="zoom" type="button">Zoom</button><button id="close" type="button">Close</button></div>
+  <div class="photo"><div><img alt=""></div></div>
+</dialog>
 </body>
 </html>

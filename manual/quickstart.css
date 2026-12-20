@@ -1,0 +1,30 @@
+/* Three companion sheets using the player’s manual reader and print dimensions. */
+#start{--ink:#f5f2e9;--muted:#b7c9d8;--rule:#36485a;--blue:var(--sky);color:var(--ink);background:#101c2b}
+#start .running{margin-bottom:0;border:0;padding:0}
+h1{display:flex;justify-content:space-between;align-items:center;width:100%;gap:8px;margin:2px 0 23px}
+h1 img{width:55%;max-width:324px}
+h1 span{font-size:17px;letter-spacing:-.02em;color:var(--sky);font-weight:600}
+#start h2{margin-top:.45em}
+#start .intro{color:#d6e1ec;margin-bottom:.7em}
+#start dt{color:var(--sky)}
+#start aside{border-color:#e9b275}
+#start aside p:first-child{margin-top:0}
+#start aside p+p{color:var(--muted)}
+dl>div{padding:.76em 0}
+dt small{margin-top:.36em}
+aside{margin:0 0 1.22em}
+aside>b{color:var(--blue);font-size:1.05em}
+.warnings ul{list-style:none;padding:0;margin:.45em 0 0;line-height:1.65}
+.warnings strong{display:inline-block;width:5em;color:var(--amber)}
+footer{margin-top:auto}
+@media screen and (max-width:630px){
+  h1{margin-bottom:1.1em}
+  h1 span{font-size:clamp(13px,3.6vw,16px)}
+  .running>a{font-size:1.25em}
+  .running>span{font-size:.9em}
+  footer{font-size:11px;letter-spacing:0;gap:5px}
+  footer i{width:15px;margin:0 2px}
+  .warnings li{position:relative;padding-left:4.65em;margin-top:.25em}
+  .warnings strong{position:absolute;left:0}
+}
+#mix dl>div{padding:.64em 0}
